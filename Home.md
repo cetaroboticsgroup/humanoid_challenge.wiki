@@ -1,3 +1,3 @@
 Welcome to the humanoid_challenge wiki!
 
-Totorial 1: 
+[Tutorial 1](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-1)
