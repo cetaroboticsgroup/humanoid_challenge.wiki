@@ -11,5 +11,5 @@
  * here is the link for hardware tutorial wiki
    (https://sites.google.com/view/humanoidchallenge/tutorial-wiki/hardware-tutorial-wiki?authuser=0)
 ### here is the list of parts in the ROBOTIS MINI kit
- 
+ ![inside the kit](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/IMG_20170707_151713.jpg)
 
