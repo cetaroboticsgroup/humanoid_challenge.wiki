@@ -1,0 +1,1 @@
+![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_8.jpg)
