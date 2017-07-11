@@ -7,8 +7,7 @@
 * open the folder and install. refer to the link below if there is any problem installing 
  [link]( http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_libraries.htm.htm)
 ### here is the list of parts in the ROBOTIS MINI kit
- ![inside the kit](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/IMG_20170707_151713.jpg)
-![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/IMG_20170707_151719.jpg)  
+![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_7.jpg)  
 ### refer to hardware tutorial wiki or** ROBOTIS MINI quick start manual** for the assembly of ROBOTIS MINI 
  * here is the link for hardware tutorial wiki
    (https://sites.google.com/view/humanoidchallenge/tutorial-wiki/hardware-tutorial-wiki?authuser=0)
