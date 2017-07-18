@@ -12,3 +12,10 @@ Therefore I create two function d(degree conversion) and SJC(Single Joint Contro
 ## Degree conversion angle to number(0-1023)
 ![](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
 Above figure is xl-320 motor 
+
+If a value is in the rage of 0~1023, it means that the motor rotates to the CCW direction.
+If a value is in the rage of 1024~2047, it means that the motor rotates to the CW direction.
+
+Joint Mode
+The unit is about 0.111rpm.
+For example, if it is set to 300, it means that the motor is moving to the CCW direction at a rate of about 33.3rpm.
