@@ -14,11 +14,16 @@
 
  1.[Run the Programe](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
 
+
  2.[Using Libraries](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_libraries.htm.htm)
  
  3.If you get the message "Board is not responding" when trying to "download" do the following, you can try Recovery Mode.
+
 [Recovery Mode](http://support.robotis.com/en/software/robotis_opencm/getting_started/recovery_mode.htm) 
 
  4.Here is same API introduce.
 [API Reference](http://support.robotis.com/en/software/dynamixel_sdk/api_reference.htm)
+
+
+### 2.3 R+ Manager 2.0
 
