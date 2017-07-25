@@ -6,7 +6,7 @@
 
 ## 2. Downloading and Using openCM IDE software
 ### 2.1 Download the openCM
-   [Download]http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm
+   [Download](http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm)
 * please click on the download button on this page linked above, it will redirect you to an other page which consists of different download links for different operating systems. download the file which runs in your operating system.
 
 ### 2.2 Using the OpenCM
