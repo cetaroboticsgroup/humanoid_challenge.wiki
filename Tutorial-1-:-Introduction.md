@@ -4,7 +4,7 @@
 ### 1. Assembly the list of parts in the ROBOTIS MINI kit
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_7.jpg) 
 
-
+[sad](asd)
 ### 2. Downloading and Using openCM IDE software
 ##2.1 Download the openCM
    [Download]http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm
