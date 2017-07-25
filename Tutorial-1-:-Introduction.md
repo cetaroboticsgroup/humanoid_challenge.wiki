@@ -11,7 +11,11 @@
 
 ##2.2 Using the Open CM
 * 
- [ROBOTIS OpenCM IDE](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
- [Using Libraries](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_libraries.htm.htm) 
- [Recovery Mode](http://support.robotis.com/en/software/robotis_opencm/getting_started/recovery_mode.htm) 
- [API Reference](http://support.robotis.com/en/software/dynamixel_sdk/api_reference.htm)
+ 1.[Run the Programe](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
+
+ 2.[Using Libraries](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_libraries.htm.htm)
+ 
+ 3.[Recovery Mode](http://support.robotis.com/en/software/robotis_opencm/getting_started/recovery_mode.htm) 
+
+ 4.[API Reference](http://support.robotis.com/en/software/dynamixel_sdk/api_reference.htm)
+
