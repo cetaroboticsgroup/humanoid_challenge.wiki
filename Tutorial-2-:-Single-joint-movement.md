@@ -1,5 +1,5 @@
 # Example 1
-[Example 1](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/SINGLE_JOINT_MOVEMENT.ino )
+[Example 1](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Dxl_Position_Speed/Dxl_Position_Speed.ino)
 ### here is a video of the joint 3 moving
 [video](https://www.youtube.com/watch?v=3ElsiTr6UkI)
 This example shows how set the position of a Dynamixel (XL-320) with ID 1. The position is set to 0 encoder ticks, sleeps for one second, then is set to 300 encoder ticks, then sleeps for one second, the repeats. 
