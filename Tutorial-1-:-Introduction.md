@@ -5,12 +5,12 @@
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_7.jpg) 
 
 ### 2. Downloading and Using openCM IDE software
-##2.1 Download the openCM
+## 2.1 Download the openCM
    [Download]http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm
 * please click on the download button on this page linked above, it will redirect you to an other page which consists of different download links for different operating systems. download the file which runs in your operating system.
 
-##2.2 Using the Open CM
-* 
+## 2.2 Using the OpenCM
+* After installing, we get starting to learn how to use the OpenCM IDE
  1.[Run the Programe](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
 
  2.[Using Libraries](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_libraries.htm.htm)
