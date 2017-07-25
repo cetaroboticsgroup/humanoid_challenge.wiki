@@ -33,5 +33,17 @@ R+ Manager can help your to know the motor's state and recovery the openCM board
 
 [Download](http://en.robotis.com/BlueAD/board.php?bbs_id=downloads&mode=view&bbs_no=1152549&page=1&key=&keyword=&sort=&scate=SOFTWARE)
 
-After installling
+After installing, connect the board and motor, then run the example"DXL-Tosser" in "06. Dynamixel" in openCM IDE. If you dont run this example, the software cant find the motor.
+Then run the R+ Manager 2.0.
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-1.png)
+Click the Robotis Mini
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-2.png)
+Click the Update & Test. Then keep click the Next
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-3.png)
+Nice Software find the motor
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-4.png)
+Now we check all the states of motor, we also can adjust the value to control the motor.
+
+
+
 
