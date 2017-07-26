@@ -1,18 +1,26 @@
 # ROBOTIS MINI
-**ROBOTIS MINI** is a programmable humanoid robot. It can controlled using a mobile phone using R+ TASK and R+ MOTION software. the robot is integrated with an open-source embedded board (openCM9.04), which compliments development and research in humanoid platform. the openCM can be programmed using an open source software (ROBOTIS openCM software). the main focus of this page will be on initializing openCM and developing programs on openCM software.
+**ROBOTIS MINI** is a programmable miniaturized humanoid robot featuring 16 XL-320 Dynamixels (16 DOF), the OpenCM9.04 C, an Arduino-like open-source embedded controller featuring a 32-bit ARM Cortex-M3 processor, connectivity via Bluetooth modules.Please note that the ROBOTIS MINI kit includes a BT-210 Bluetooth module. This module is compatible with Android smart devices that support Bluetooth 2.1 or higher. In order to use the ROBOTIS MINI with iOS, you MUST purchase the BT-410 Bluetooth module as it is sold SEPARATELY. It can be controlled using a mobile phone using R+ TASK and R+ MOTION software.The robot is integrated with an open-source embedded board (OpenCM9.04), which compliments development and research in the humanoid platform.The OpenCM can be programmed using an open source software (ROBOTIS OpenCM software). The main focus of this page will be on initializing OpenCM and developing programs on OpenCM software.
+ For further details you can go to (http://www.robotis.us/robotis-mini-intl/)
 
 # 1. Assembly the list of parts in the ROBOTIS MINI kit
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_7.jpg) 
 
 # 2. Downloading and Using openCM IDE software
-## 2.1 Download the openCM
-   [Download](http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm)
-* please click on the download button on this page linked above, it will redirect you to an other page which consists of different download links for different operating systems. download the file which runs in your operating system.
+## 2.1 Download the openCM 
+   [DOWNLOAD](http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm)
+* Please follow the link about saying DOWNLOAD, click on the DOWNLOAD button will  redirect you to another page which consists of download links for **Windows** , **OS** and **Linux** Operating system. download the file which runs in your operating system.
 
 ## 2.2 Using the OpenCM
-* After installing, we get starting to learn how to use the OpenCM IDE
+* After installing, Let's get started with some sample program given in the Library of OpenCM  IDE.
 
 ### 2.2.1.Getting started
+OPEN 'OpenCM IDE'
+ Go to the folder where you installed the software, Look for the icon  and double click it 
+
+ You will got upto this window 
+
+
+
 [Run the Programe](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
 
  I recommend run the example to learn. But be careful **Change Motor ID Example**. You should run this example on one motor, otherwise it will change all your 16 motor in one ID. It will cost you 3 hours to fix it.
