@@ -50,8 +50,9 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
     delay(1*T); 
 ```
 This function is to control single motor. 
+“setpostion”command, we can write speed and goal position to motor.
 This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
-
+After checking the manual, we can find every motor speed unit is about 0.111rpm = 0.67deg/s. 
 ```
     SerialUSB.print("Present Speed");
     SerialUSB.println(speed);
@@ -65,6 +66,5 @@ This function can calculate the speed depend on the distance (goal position to p
 
 we can use this botton in the IDE Upper right corner to watch it.
 
-“setpostion”command, we can write speed and goal position to motor.
-Check the manual, we can find every motor speed unit is about 0.111rpm = 0.67deg/s. 
+
 
