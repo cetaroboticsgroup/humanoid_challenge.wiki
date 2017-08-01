@@ -10,6 +10,57 @@
    [DOWNLOAD](http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm)
 * Please follow the link about saying DOWNLOAD, click on the DOWNLOAD button will  redirect you to another page which consists of download links for **Windows** , **OS** and **Linux** Operating system. download the file which runs in your operating system.
 
+(PIC)
+This is some Tools information, which you will be seen in software Tool menu. 
+## 2.1.1 Motor
+* Here XL-320 server motor is used in tutorials, it has Weights of 16.7, Stall Torque of 0.39N.m, No loading Speed: 114 rpm (at 7.4V, 0.18A)
+
+Image  (Motor_1 & Motor_2 ) Following is the Control Table to access the Motor 
+
+To get the more information on the Motors technical features like Baut rates, Delay time, Angle limits, Control mode, Status  Led info, RAM and all the other specification you can get it from the this link 
+http://support.robotis.com/en/product/actuator/dynamixel_x/xl_series/xl-320.htm
+
+## 2.1.2 Open CM 9.04
+*  Board 
+ 
+Open CM9.04 is Arduino type board comes in three different Types ie A - Type ,B-Type and C - Type.
+ OpenCM9.04’s block diagram is shown below. OpenCM9.04’s schematic is based on 32bit Cortex-M3 core STM32F103CB microcontroller.
+The power schematic is designed to cascade through 5V and 3.3V regulators. 5V is supplied to TTL bus and 3.3V is supplied to microcontrollers, 5-pin port and 4-pin communication port.
+OpenCM9.04 supports USB2.0 FS. Micro-B connector is used to download the program or perform data communication.
+Pin 11(TX1) & Pin 12(RX1) cannot be used simultaneously because USART Channel 1 is assigned to DYNAMIXEL TTL Bu
+
+
+Image_Components 
+
+1. Power Switch
+
+2. Series Battery Socket
+
+3. Dynamixel TTL 3 PIN 
+
+4. Communication Port  
+
+5. User Button  
+
+6. Ext. ADC Ref Jumper 
+
+7. Micro-B USB.
+
+8. Status LED :
+
+9. Reset Button
+
+10. JTAG/SWD 4 PIN
+
+11. 5 -pin Port
+
+12. I/O Header 
+
+To get the more infomration Click on this link 
+http://support.robotis.com/en/product/controller/opencm9.04.htm
+
+
+
 ## 2.2 Using the OpenCM
 * After installing, Let's get started with some sample program given in the Library of OpenCM  IDE.
 
