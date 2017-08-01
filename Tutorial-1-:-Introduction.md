@@ -10,10 +10,16 @@
    [DOWNLOAD](http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm)
 * Please follow the link about saying DOWNLOAD, click on the DOWNLOAD button will  redirect you to another page which consists of download links for **Windows** , **OS** and **Linux** Operating system. download the file which runs in your operating system.
 
-(PIC)
+![tools](https://user-images.githubusercontent.com/29968306/28810636-c5586e34-7658-11e7-9c24-5dc05b1126e1.PNG)
+
 This is some Tools information, which you will be seen in software Tool menu. 
 ## 2.1.1 Motor
+![xl-320](https://user-images.githubusercontent.com/29968306/28810088-d37bec00-7655-11e7-9679-af941bb5cc6f.jpg)
+
 * Here XL-320 server motor is used in tutorials, it has Weights of 16.7, Stall Torque of 0.39N.m, No loading Speed: 114 rpm (at 7.4V, 0.18A)
+
+![motor_1](https://user-images.githubusercontent.com/29968306/28810356-5975c212-7657-11e7-94c3-5439fd935ba1.PNG)
+![motor_2](https://user-images.githubusercontent.com/29968306/28810383-84c28b4e-7657-11e7-9822-781dc76b2e02.PNG)
 
 Image  (Motor_1 & Motor_2 ) Following is the Control Table to access the Motor 
 
@@ -21,16 +27,25 @@ To get the more information on the Motors technical features like Baut rates, De
 http://support.robotis.com/en/product/actuator/dynamixel_x/xl_series/xl-320.htm
 
 ## 2.1.2 Open CM 9.04
-*  Board 
+  *  Board 
+
+![open_cm9 04 board](https://user-images.githubusercontent.com/29968306/28810426-b73bae66-7657-11e7-9cfb-4beb99d817e4.PNG)
  
-Open CM9.04 is Arduino type board comes in three different Types ie A - Type ,B-Type and C - Type.
+Open CM9.04 is Arduino type board comes in three different Types ie A - Type , B-Type and C - Type.
  OpenCM9.04’s block diagram is shown below. OpenCM9.04’s schematic is based on 32bit Cortex-M3 core STM32F103CB microcontroller.
+
+
+![opencm9 04_22_block _diagram](https://user-images.githubusercontent.com/29968306/28810669-f76ab6fc-7658-11e7-83c0-29a8bd292a64.png)
+
 The power schematic is designed to cascade through 5V and 3.3V regulators. 5V is supplied to TTL bus and 3.3V is supplied to microcontrollers, 5-pin port and 4-pin communication port.
 OpenCM9.04 supports USB2.0 FS. Micro-B connector is used to download the program or perform data communication.
 Pin 11(TX1) & Pin 12(RX1) cannot be used simultaneously because USART Channel 1 is assigned to DYNAMIXEL TTL Bu
 
 
 Image_Components 
+
+![opencm9 04 main_components](https://user-images.githubusercontent.com/29968306/28810451-d6201b50-7657-11e7-81e0-81ae6d2e78d3.png)
+
 
 1. Power Switch
 
@@ -59,22 +74,29 @@ Image_Components
 To get the more infomration Click on this link 
 http://support.robotis.com/en/product/controller/opencm9.04.htm
 
-
+![board_control_table](https://user-images.githubusercontent.com/29968306/28810492-ffc67922-7657-11e7-9085-1bcad2092288.PNG)
 
 ## 2.2 Using the OpenCM
 * After installing, Let's get started with some sample program given in the Library of OpenCM  IDE.
 
 ### 2.2.1.Getting started
 OPEN 'OpenCM IDE'
- Go to the folder where you installed the software, Look for the icon  and double click it 
+ Go to the folder where you installed the software, Look for the icon ![icon](https://user-images.githubusercontent.com/29968306/28810697-1ef18b92-7659-11e7-8544-64a17d439c02.PNG)
+  and double click it 
 
  You will got upto this window 
 
 
+![opencm_ide_1](https://user-images.githubusercontent.com/29968306/28810729-3cb4fe52-7659-11e7-9e66-cbaedaa11d9f.png)
+
 
 [Run the Programe](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
 
- I recommend run the example to learn. But be careful **Change Motor ID Example**. You should run this example on one motor, otherwise it will change all your 16 motor in one ID. It will cost you 3 hours to fix it.
+ I recommend run the example to learn. But be careful **Change Motor ID Example**.
+
+![starting exmaples](https://user-images.githubusercontent.com/29968306/28810751-575b6f20-7659-11e7-8d4c-4fc18d226f5d.PNG)
+
+ You should run this example on one motor, otherwise it will change all your 16 motor in one ID. It will cost you 3 hours to fix it.
  
 ### 2.2.2 Trouble Shooting
 If you get the message "Board is not responding" when trying to "download" do the following, you can try Recovery Mode.
