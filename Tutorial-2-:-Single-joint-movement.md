@@ -9,13 +9,55 @@ This example shows how set the position of a Dynamixel (XL-320) with ID 1. The p
 In the first example, we use delay(1000) to give motor enough time to run command and use number(0-1023) to control the motor angel.
 Using number isn't intuitive. We need calculate delay time for every motion 
 Therefore I create two function d(degree conversion) and SJC(Single Joint Control) to replace them.
+
 ## Degree conversion angle to number(0-1023)
-![](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
-Above figure is xl-320 motor 
+![xl-320 motor ](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
 
-If a value is in the rage of 0~1023, it means that the motor rotates to the CCW direction.
-If a value is in the rage of 1024~2047, it means that the motor rotates to the CW direction.
+We can see the motor move range is 0-300, the middle position is 150 degree. This is good for us to design the motion for robot.
 
-Joint Mode
-The unit is about 0.111rpm.
-For example, if it is set to 300, it means that the motor is moving to the CCW direction at a rate of about 33.3rpm.
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/engine-Postion.png)
+
+We adjust the middle to 0 degree. CCW is positive and CW is negative.So 150 degree is 1023,-150 is 0 and 0 degree is 512.
+Using the number(0-1023) to control the motor isn't intuitive. For convenience， we need a angle conversion.
+
+`//Angle conversion (degree to 0-1023)
+int d (float input){
+  int output;
+  if (input < 0){
+    output = (input+150)/300*1024;
+  }
+  else{
+    output = input/300*1023+512;
+  }
+ return (output);
+}`
+
+This function input is degree, output is control number for motor.
+
+## Single Joint Control function
+`void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
+{
+    int speed;
+    int PP = Dxl.readWord(ID,37); // PP:Present Postion
+      speed = ((GP-PP)*1000/T)/0.67; //unit is about 0.111rpm = 0.67deg/s 
+      if(speed>1023){speed=1023;}
+      if(speed<0){speed=-speed;}
+  
+    Dxl.writeWord(ID,32,speed) ; // wirte word to motor
+    Dxl.writeWord(ID,30,GP) ;
+    delay(1*T); 
+    SerialUSB.print("Present Speed");
+    SerialUSB.println(speed);
+    SerialUSB.println(PP);
+}`
+This function is to control single motor. 
+This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
+"SerialUSB.print" is to monitor the function working state.
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/monitor.png)
+
+we can use this botton in the IDE Upper right corner to watch it.
+
+“setpostion”command, we can write speed and goal position to motor.
+Check the manual, we can find every motor speed unit is about 0.111rpm = 0.67deg/s. 
+
