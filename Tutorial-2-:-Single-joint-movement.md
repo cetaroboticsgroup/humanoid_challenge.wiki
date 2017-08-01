@@ -35,7 +35,8 @@ int d (float input){
 This function input is degree, output is control number for motor.
 
 ## Single Joint Control function
-`void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
+`
+void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
 {
     int speed;
     int PP = Dxl.readWord(ID,37); // PP:Present Postion
@@ -44,13 +45,15 @@ This function input is degree, output is control number for motor.
       if(speed<0){speed=-speed;}
     Dxl.writeWord(ID,32,speed) ; // wirte word to motor
     Dxl.writeWord(ID,30,GP) ;
-    delay(1*T); `
+    delay(1*T); 
+`
 
 `
     SerialUSB.print("Present Speed");
     SerialUSB.println(speed);
     SerialUSB.println(PP);
-}`
+}
+`
 This function is to control single motor. 
 This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
 "SerialUSB.print" is to monitor the function working state.
