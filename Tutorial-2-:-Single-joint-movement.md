@@ -20,7 +20,8 @@ We can see the motor move range is 0-300, the middle position is 150 degree. Thi
 We adjust the middle to 0 degree. CCW is positive and CW is negative.So 150 degree is 1023,-150 is 0 and 0 degree is 512.
 Using the number(0-1023) to control the motor isn't intuitive. For convenience， we need a angle conversion.
 
-`//Angle conversion (degree to 0-1023)
+```
+//Angle conversion (degree to 0-1023)
 int d (float input){
   int output;
   if (input < 0){
@@ -30,12 +31,13 @@ int d (float input){
     output = input/300*1023+512;
   }
  return (output);
-}`
+}
+```
 
 This function input is degree, output is control number for motor.
 
 ## Single Joint Control function
-`
+```
 void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
 {
     int speed;
@@ -46,16 +48,17 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
     Dxl.writeWord(ID,32,speed) ; // wirte word to motor
     Dxl.writeWord(ID,30,GP) ;
     delay(1*T); 
-`
+```
+This function is to control single motor. 
+This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
 
-`
+```
     SerialUSB.print("Present Speed");
     SerialUSB.println(speed);
     SerialUSB.println(PP);
 }
-`
-This function is to control single motor. 
-This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
+```
+
 "SerialUSB.print" is to monitor the function working state.
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/monitor.png)
