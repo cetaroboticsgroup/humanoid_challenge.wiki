@@ -21,7 +21,7 @@ This is some Tools information, which you will be seen in software Tool menu.
 ![motor_1](https://user-images.githubusercontent.com/29968306/28810356-5975c212-7657-11e7-94c3-5439fd935ba1.PNG)
 ![motor_2](https://user-images.githubusercontent.com/29968306/28810383-84c28b4e-7657-11e7-9822-781dc76b2e02.PNG)
 
-Image  (Motor_1 & Motor_2 ) Following is the Control Table to access the Motor 
+Following is the Control Table to access the Motor 
 
 To get the more information on the Motors technical features like Baut rates, Delay time, Angle limits, Control mode, Status  Led info, RAM and all the other specification you can get it from the this link 
 http://support.robotis.com/en/product/actuator/dynamixel_x/xl_series/xl-320.htm
