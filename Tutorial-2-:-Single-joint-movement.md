@@ -42,7 +42,6 @@ This function input is degree, output is control number for motor.
       speed = ((GP-PP)*1000/T)/0.67; //unit is about 0.111rpm = 0.67deg/s 
       if(speed>1023){speed=1023;}
       if(speed<0){speed=-speed;}
-  
     Dxl.writeWord(ID,32,speed) ; // wirte word to motor
     Dxl.writeWord(ID,30,GP) ;
     delay(1*T); 
