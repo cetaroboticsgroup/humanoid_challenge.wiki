@@ -38,6 +38,8 @@ It represents the location of data. To read from or write data to Control Table,
 To get the more information on the Motors technical features like Baut rates, Delay time, Angle limits, Control mode, Status  Led info, RAM and all the other specification you can get it from the this link 
 http://support.robotis.com/en/product/actuator/dynamixel_x/xl_series/xl-320.htm
 
+We can attempt to adjust these value in R+ Manager (2.3 introduce it).
+
 ## 2.1.2 Open CM 9.04
   *  Board 
 
@@ -158,6 +160,7 @@ Nice Software find the motor
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-4.png)
 
 Now we check all the states of motor, we also can adjust the value to control the motor.
+The address value table is in 2.1.1.
 
 
 
