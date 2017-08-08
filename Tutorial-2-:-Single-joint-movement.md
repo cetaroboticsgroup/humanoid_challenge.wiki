@@ -2,6 +2,8 @@ Here we will show some of the examples to get you understand the interface and c
 
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_8.jpg)
 
+We have two example in this tutorial. The first example use the official API DXL.setPostion. It can adjust the goal position and speed. The second one is created by myself. We input time to control. 
+
 ***
 
 # Example 1
