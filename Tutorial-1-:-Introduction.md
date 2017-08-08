@@ -84,10 +84,16 @@ Pin 11(TX1) & Pin 12(RX1) cannot be used simultaneously because USART Channel 1 
 
 12. I/O Header 
 
-To get the more information Click on this link 
-http://support.robotis.com/en/product/controller/opencm9.04.htm
 
+The Control Table is a structure of data implemented in the controller. Users can read a value from a specific address to monitor the status of controller or write a value to an address to control the controller and connected devices to the controller.
+ 
+Area (EEPROM, RAM)
+The Control Table is divided into 2 Areas. Data in the RAM Area is reset to initial values when the controller  is turned on (Volatile). On the other hand, modified values in the EEPROM Area are kept even when the controller is turned off (Non-Volatile).
+ 
 ![board_control_table](https://user-images.githubusercontent.com/29968306/28810492-ffc67922-7657-11e7-9085-1bcad2092288.PNG)
+
+
+To get the more information [Click here](http://support.robotis.com/en/product/controller/opencm9.04.htm)
 
 ## 2.2 Using the OpenCM
 * After installing, Let's get started with some sample program given in the Library of OpenCM  IDE.
