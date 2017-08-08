@@ -10,4 +10,4 @@ In this tutorial, We will start with basic Programing for Humanoid Robotics.Here
 
 [Tutorial 3: Multi-joint-movement ](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial_3-(multi-joint-control-of-Upper-Body))
 
-This section describes the access of the multiple joints by using General specified Function.  
+This section describes the access of the multiple joints by using General specified Function.
