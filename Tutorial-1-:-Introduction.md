@@ -53,8 +53,9 @@ The power schematic is designed to cascade through 5V and 3.3V regulators. 5V is
 OpenCM9.04 supports USB2.0 FS. Micro-B connector is used to download the program or perform data communication.
 Pin 11(TX1) & Pin 12(RX1) cannot be used simultaneously because USART Channel 1 is assigned to DYNAMIXEL TTL Bu
 
+**Pin description of Board**
 
-Image_Components 
+
 
 ![opencm9 04 main_components](https://user-images.githubusercontent.com/29968306/28810451-d6201b50-7657-11e7-81e0-81ae6d2e78d3.png)
 
@@ -104,7 +105,11 @@ OPEN 'OpenCM IDE'
 
 [Run the Programe](http://support.robotis.com/en/software/robotis_opencm/getting_started/opencm_ide.htm.htm) 
 
- I recommend run the example to learn. But be careful **Change Motor ID Example**.
+ _**Warning **_
+
+>  I recommend run the example to learn. But be careful **Change Motor ID Example**. This program can change the ID of the Motor. ID is the reference we are using to access the motor. This will create huge mess.
+
+
 
 ![starting exmaples](https://user-images.githubusercontent.com/29968306/28810751-575b6f20-7659-11e7-8d4c-4fc18d226f5d.PNG)
 
@@ -117,7 +122,10 @@ If you get the message "Board is not responding" when trying to "download" do th
 
 ### 2.2.3.API introduce.
 
-[API Reference](http://support.robotis.com/en/software/dynamixel_sdk/api_reference.htm)
+API (Application Programming Interface) mode is a frame-based method for sending and receiving data to and from a radio's serial UART. The API is an alternative to the default transparent mode. The API allows the programmer the ability to: Change parameters without entering command mode (XBee only)
+
+For more information
+[Click here](http://support.robotis.com/en/software/dynamixel_sdk/api_reference.htm)
 
 
 ## 2.3 R+ Manager 2.0
@@ -128,13 +136,21 @@ R+ Manager can help your to know the motor's state and recovery the openCM board
 
 After installing, connect the board and motor, then run the example"DXL-Tosser" in "06. Dynamixel" in openCM IDE. If you dont run this example, the software cant find the motor.
 Then run the R+ Manager 2.0.
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-1.png)
+
 Click the Robotis Mini
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-2.png)
+
 Click the Update & Test. Then keep click the Next
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-3.png)
+
 Nice Software find the motor
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-4.png)
+
 Now we check all the states of motor, we also can adjust the value to control the motor.
 
 
