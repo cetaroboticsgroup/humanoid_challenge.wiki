@@ -18,10 +18,22 @@ This is some Tools information, which you will be seen in software Tool menu.
 
 * Here XL-320 server motor is used in tutorials, it has Weights of 16.7, Stall Torque of 0.39N.m, No loading Speed: 114 rpm (at 7.4V, 0.18A)
 
+
+
+**Control Table**
+
+
+EEPROM and RAM
+Data in RAM area is reset to the initial value whenever the power is turned on while data in EEPROM area is kept once the value is set even if the power is turned off.
+
+
+Address
+It represents the location of data. To read from or write data to Control Table, the user should assign the correct address in the Instruction Packet.
+
+
 ![motor_1](https://user-images.githubusercontent.com/29968306/28810356-5975c212-7657-11e7-94c3-5439fd935ba1.PNG)
 ![motor_2](https://user-images.githubusercontent.com/29968306/28810383-84c28b4e-7657-11e7-9822-781dc76b2e02.PNG)
 
-Following is the Control Table to access the Motor 
 
 To get the more information on the Motors technical features like Baut rates, Delay time, Angle limits, Control mode, Status  Led info, RAM and all the other specification you can get it from the this link 
 http://support.robotis.com/en/product/actuator/dynamixel_x/xl_series/xl-320.htm
@@ -71,7 +83,7 @@ Image_Components
 
 12. I/O Header 
 
-To get the more infomration Click on this link 
+To get the more information Click on this link 
 http://support.robotis.com/en/product/controller/opencm9.04.htm
 
 ![board_control_table](https://user-images.githubusercontent.com/29968306/28810492-ffc67922-7657-11e7-9085-1bcad2092288.PNG)
@@ -110,7 +122,7 @@ If you get the message "Board is not responding" when trying to "download" do th
 
 ## 2.3 R+ Manager 2.0
 
-R+ Manager can help your to know the motor's state and recovery the openCM board. This is a very good tools to hlep you learn and develop .
+R+ Manager can help your to know the motor's state and recovery the openCM board. This is a very good tools to hlep you learn and develop.
 
 [Download](http://en.robotis.com/BlueAD/board.php?bbs_id=downloads&mode=view&bbs_no=1152549&page=1&key=&keyword=&sort=&scate=SOFTWARE)
 
