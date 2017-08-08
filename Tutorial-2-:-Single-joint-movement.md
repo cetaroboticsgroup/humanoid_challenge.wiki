@@ -1,5 +1,6 @@
 Here we will show some of the examples to get you understand the interface and control structure of the OpenCM with (XL-320 ) Motor.For beginning, we will show how to Program for one separate joints(Motor). 
 
+![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_8.jpg)
 
 ***
 
