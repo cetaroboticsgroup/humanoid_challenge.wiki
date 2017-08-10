@@ -25,7 +25,7 @@ Using number isn't intuitive. We need to calculate delay time for every motion
 Therefore I create two function d(degree conversion) and SJC(Single Joint Control) to replace them.
 
 
-[Example 2](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/SINGLE_JOINT_MOVEMENT.ino )
+[Example 2](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/singleJointControl/singleJointControl.ino)
 
 ## Degree conversion angle to number(0-1023)
 ![xl-320 motor ](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
