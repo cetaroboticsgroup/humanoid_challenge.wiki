@@ -5,6 +5,16 @@
 # 1. Assembly the list of parts in the ROBOTIS MINI kit
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_7.jpg) 
 
+Its parts are  3D printable; You could 3D print different colored feet, hands, or legs with vibrant filament colors to personalize your bot. DARwIn-Mini also has neat embedded LEDs to enhance his activities.
+
+![board](https://user-images.githubusercontent.com/29968306/29178986-2676e5e6-7dc1-11e7-81be-2878e66f86a4.PNG)
+
+DARwIn-Mini comes with a rechargeable lithium-ion battery and is compatible with the BIOLOID STEM robotics system.
+
+![robotis_1](https://user-images.githubusercontent.com/29968306/29179109-7b6681a6-7dc1-11e7-9220-11f045a61183.jpg)
+
+Darwin-Mini utilizes the OpenCM9.04-C microcontroller, which runs on a 32bit ARM Cortex-M3, and is easily programmed over USB with Robotis’ OpenCM software. 
+
 # 2. Downloading and Using openCM IDE software
 ## 2.1 Download the openCM 
    [DOWNLOAD](http://support.robotis.com/en/software/robotis_opencm/robotis_opencm.htm)
