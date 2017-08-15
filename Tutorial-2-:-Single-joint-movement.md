@@ -107,10 +107,10 @@ The same as wirteword speed.
 The video show -90 to 90 degree in two speed.
 
 ```
-SJC(5,-90,1000);
-SJC(5,90,1000);
-SJC(5,-90,3000);
-SJC(5,90,3000);
+SJC(5,-90,500);
+SJC(5,90,500);
+SJC(5,-90,2000);
+SJC(5,90,2000);
 ```
 
 
