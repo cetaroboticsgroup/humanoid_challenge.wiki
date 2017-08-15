@@ -30,11 +30,12 @@ Therefore I create two function d(degree conversion) and SJC(Single Joint Contro
 ## Degree conversion angle to number(0-1023)
 ![xl-320 motor ](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
 
-We can see the motor move range is 0-300, the middle position is 150 degree. This is good for us to design the motion for robot.
+We can see the motor move range is 0-300, the middle position is 150 degree. 
+This isn't good for us to design the motion for robot. Therefore, let's do some deformation.
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/engine-Postion.png)
 
-We adjust the middle to 0 degree. CCW is positive and CW is negative.So 150 degree is 1023,-150 is 0 and 0 degree is 512.
+Adjusting the middle to 0 degree. CCW is positive and CW is negative.So 150 degree is 1023,-150 is 0 and 0 degree is 512.
 Using the number(0-1023) to control the motor isn't intuitive. For convenience， we need a angle conversion.
 
 ```
@@ -66,6 +67,20 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
     Dxl.writeWord(ID,30,GP) ;
     delay(1*T); 
 ```
+
+```
+Dxl.writeWord(ID,30,GP) ;
+```
+To move the Dynamixel to the desired location we need to input the desired location to the address that corresponds to the Goal Position. It is composed of 2 bytes (a low-order byte and a high-order byte) as shown below, and instead of accesses them individually we recommend recording 2 bytes (1 word) to the low-order byte 30(0x1E) using writeWord().
+
+ | Address | Size(byet) |       Name    |   Description   | Access | Inital Value | Min | Max |
+ | ------- | ---------- | ------------- | --------------- | ------ | ------------ | --- | --- |
+ | 30      | 2          | Goal Position | Goal Position   | RW     |   -          | 0   | 1023|
+
+We can check this address in Tutorial 1(2.2.1 Motor).
+The same as wirteword speed.
+
+
 This function is to control single motor. 
 “setpostion”command, we can write speed and goal position to motor.
 This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
