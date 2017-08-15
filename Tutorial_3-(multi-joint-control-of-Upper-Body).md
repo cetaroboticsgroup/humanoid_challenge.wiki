@@ -20,8 +20,9 @@ void loop() {
 ```
 
 # 2.Multiparty Joint Control
+[Example](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/multiJointControl/multiJointControl.ino)
 
-WE use the array to input commands to motor. And every motion have the same running time
+The example use the array to input commands to motor. And every motion have the same running time
 
 ## 2.1 MJC function
 
@@ -48,6 +49,27 @@ void MJC(int GP[17],int T){
 }
 ```
 
+CW/CCW Angle Limit
+
+The angle limit allows the motion to be restrained.
+
+The range and the unit of the value is the same as Goal Position(Address 30, 31).
+
+    CW Angle Limit: the minimum value of Goal Position(Address 30, 31)
+    CCW Angle Limit: the maximum value of Goal Position(Address 30, 31)
+
+The following two modes can be set pursuant to the value of CW and CCW.
+
+| Operation Type| CW / CCW|
+| ------| ------ | 
+| Wheel Mode | Wheel Mode both are 0|
+| Joint Mode| neither at 0|
+
+The wheel mode can be used to wheel-type operation robots since motors of the robots spin infinitely.
+
+The joint mode can be used to multi-joints robot since the robots can be controlled with specific angles.
+
+
 ## 2.2 Angle Array
 ```
 int GP[17];  //Goal Position Array
@@ -55,18 +77,24 @@ int T;      // Run Time
 int ID;
 GP[0]=0;
 for (ID=1;ID<=16;ID++){
-  GP[ID] = Dxl.readWord(ID,37);  //readcurrent postion to GP, Initialize GP
+  GP[ID] = Dxl.readWord(ID,37);  //read current postion to GP, Initialize GP
   }
   
 //motion 2
   GP[1] = d(-60);
   GP[2] = d(-60);
   T = 1000;
-  MJC(GP,T);
+  MJC(GP,T);  // call MJC
 
 ```
-
-
+In the example, it use changing individual element of array to control joint.
+We also can built a new array to create a new frame.
+Ex:
+```
+  float GP7[17] = {0,-14.65,-29.3,-73.24,73.24,0,0,0,0,-32.23,20.51,29.3,-29.3,10.25,-21.97,0,0};
+  T = 140;
+  MJC(GP7,T);
+```
 
 
 
