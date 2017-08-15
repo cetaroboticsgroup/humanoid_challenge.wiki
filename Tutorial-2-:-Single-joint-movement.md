@@ -27,16 +27,8 @@ Therefore I create two function d(degree conversion) and SJC(Single Joint Contro
 
 [Example 2](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/singleJointControl/singleJointControl.ino)
 
-[Video](https://www.youtube.com/watch?v=vQpBvA7Atk8)
+[Video](https://www.youtube.com/edit?o=U&video_id=ObVyh-FxbZk)
 
-The video show -90 to 90 degree in two speed.
-
-```
-SJC(5,-90,1000);
-SJC(5,90,1000);
-SJC(5,-90,3000);
-SJC(5,90,3000);
-```
 
 ## Degree conversion angle to number(0-1023)
 ![xl-320 motor ](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
@@ -109,6 +101,17 @@ Dxl.writeWord(ID,30,GP) ;
 
 We can check this address in Tutorial 1(2.2.1 Motor).
 The same as wirteword speed.
+
+[Video of different speed](https://www.youtube.com/watch?v=vQpBvA7Atk8)
+
+The video show -90 to 90 degree in two speed.
+
+```
+SJC(5,-90,1000);
+SJC(5,90,1000);
+SJC(5,-90,3000);
+SJC(5,90,3000);
+```
 
 
 
