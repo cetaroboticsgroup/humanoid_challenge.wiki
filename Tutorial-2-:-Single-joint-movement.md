@@ -68,10 +68,11 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
     delay(1*T); 
 ```
 
+To move the Dynamixel to the desired location we need to input the desired location to the address that corresponds to the Goal Position. It is composed of 2 bytes (a low-order byte and a high-order byte) as shown below, and instead of accesses them individually we recommend recording 2 bytes (1 word) to the low-order byte 30(0x1E) using writeWord().
+
 ```
 Dxl.writeWord(ID,30,GP) ;
 ```
-To move the Dynamixel to the desired location we need to input the desired location to the address that corresponds to the Goal Position. It is composed of 2 bytes (a low-order byte and a high-order byte) as shown below, and instead of accesses them individually we recommend recording 2 bytes (1 word) to the low-order byte 30(0x1E) using writeWord().
 
  | Address | Size(byet) |       Name    |   Description   | Access | Inital Value | Min | Max |
  | ------- | ---------- | ------------- | --------------- | ------ | ------------ | --- | --- |
