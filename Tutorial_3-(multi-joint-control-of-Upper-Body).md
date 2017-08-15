@@ -1,6 +1,9 @@
 # 1.The structure of Robotis
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/structure.png)
 
+video about postive
+
+
 The posture of above picture is when all motor position equals 0 degree(512). Let's run the following code. If the posture is different, your robot have assembly error( the motor angle is wrong). Please fix it first.
 
 ```
