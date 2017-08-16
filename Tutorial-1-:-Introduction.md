@@ -1,11 +1,11 @@
 # ROBOTIS MINI
 **ROBOTIS MINI** is a programmable miniaturized humanoid robot featuring 16 XL-320 Dynamixels (16 DOF), the OpenCM9.04 C, an Arduino-like open-source embedded controller featuring a 32-bit ARM Cortex-M3 processor, connectivity via Bluetooth modules.Please note that the ROBOTIS MINI kit includes a BT-210 Bluetooth module. This module is compatible with Android smart devices that support Bluetooth 2.1 or higher. In order to use the ROBOTIS MINI with iOS, you MUST purchase the BT-410 Bluetooth module as it is sold SEPARATELY. It can be controlled using a mobile phone using R+ TASK and R+ MOTION software.The robot is integrated with an open-source embedded board (OpenCM9.04), which compliments development and research in the humanoid platform.The OpenCM can be programmed using an open source software (ROBOTIS OpenCM software). The main focus of this page will be on initializing OpenCM and developing programs on OpenCM software.
- For further details you can go to (http://www.robotis.us/robotis-mini-intl/)
+ For further details, you can go to (http://www.robotis.us/robotis-mini-intl/)
 
 # 1. Assembly the list of parts in the ROBOTIS MINI kit
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_7.jpg) 
 
-Its parts are  3D printable; You could 3D print different colored feet, hands, or legs with vibrant filament colors to personalize your bot. DARwIn-Mini also has neat embedded LEDs to enhance his activities.
+Its parts are  3D printable; You could 3D print different colored feet, hands, or legs with vibrant filament colors to personalize your bot. DARwIn-Mini also has neat embedded LEDs to enhance his activities.There would be a manual (Quick start) you will be found the "ROBOTIS Darwin-Mini Humanoid Robot" Box. 'Quick Start' will give you the parts specification of counts, size and some information on it. 
 
 ![board](https://user-images.githubusercontent.com/29968306/29178986-2676e5e6-7dc1-11e7-81be-2878e66f86a4.PNG)
 
