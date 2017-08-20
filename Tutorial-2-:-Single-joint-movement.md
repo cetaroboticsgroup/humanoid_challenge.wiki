@@ -7,7 +7,7 @@ We have two example in this tutorial. The first example (Example 1) use the offi
 
 
 ***
-**Rotation Explanation**
+# **Rotation Explanation**
 
 As you can see the figure above 
 Left_Hand_rule
@@ -108,8 +108,9 @@ After checking the manual, we can find every motor speed unit is about 0.111rpm 
 
 we can use this button in the IDE Upper right corner to watch it.
 
-_**The Use of Write world**_
+***
 
+#  Write_World 
 Let’s us describe the **Dxl.writeWorld** function 
 
 Format of Function
