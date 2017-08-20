@@ -1,11 +1,31 @@
-Here we will show some of the examples to get you understand the interface and control structure of the OpenCM with (XL-320 ) Motor.For beginning, we will show how to Program for one separate joints(Motor). 
+Here we will show some of the examples to get you understand the interface and control structure of the OpenCM with (XL-320 ) Motor.For the beginning, we will show how to Program for one separate joint(Motor). 
 
 ![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_8.jpg)
 
 We have two example in this tutorial. The first example (Example 1) use the official API DXL.setPostion. It can adjust the goal position and speed. The second one (Example 2) is created by Baogang Wu. We input time to control. 
 
-***
 
+
+***
+**Rotation Explanation**
+
+As you can see the figure above 
+Left_Hand_rule
+
+
+![left_hand](https://user-images.githubusercontent.com/29968306/29499279-bec9b5ea-85db-11e7-903a-ae97dd3ed6dc.jpg)
+
+You can see the rotation rule Left-hand rule
+Three coordinate is shown indicating the figure with respective coordinates.
+
+![left_hand rule](https://user-images.githubusercontent.com/29968306/29499296-0ea6945c-85dc-11e7-9a02-78f9934a68a5.png)
+
+
+This figure has two different Direction of rotation in X,Y and Z different rotation.
+Left side is positive Direction for the rotation while the right is negative. Following are some example to illustrate the working of this coordinates with the specified angles.  
+
+
+***
 # Example 1
 
 This example shows how to set the position of a Dynamixel (XL-320) with ID 1. The position is set to 0 encoder ticks, sleeps for one second, then is set to 300 encoder ticks, then sleeps for one second, the repeats. 
@@ -39,7 +59,7 @@ This isn't good for us to design the motion for robot. Therefore, let's do some 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/engine-Postion.png)
 
 Adjusting the middle to 0 degree. CCW is positive and CW is negative.So 150 degree is 1023,-150 is 0 and 0 degree is 512.
-Using the number(0-1023) to control the motor isn't intuitive. For convenience， we need a angle conversion.
+Using the number(0-1023) to control the motor isn't intuitive. For convenience， we need an angle conversion.
 
 ```
 //Angle conversion (degree to 0-1023)
@@ -86,7 +106,7 @@ After checking the manual, we can find every motor speed unit is about 0.111rpm 
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/monitor.png)
 
-we can use this botton in the IDE Upper right corner to watch it.
+we can use this button in the IDE Upper right corner to watch it.
 
 _**The Use of Write world**_
 
@@ -137,8 +157,11 @@ Dxl.writeWord(ID,30,GP) ;
  | ------- | ---------- | ------------- | --------------- | ------ | ------------ | --- | --- |
  | 30      | 2          | Goal Position | Goal Position   | RW     |   -          | 0   | 1023|
 
+
+
 We can check this address in Tutorial 1(2.2.1 Motor).
 The same as wirteword speed.
+
 
 [Video of different speed](https://www.youtube.com/watch?v=vQpBvA7Atk8)
 
