@@ -29,43 +29,6 @@ Therefore I create two function d(degree conversion) and SJC(Single Joint Contro
 
 [Video](https://www.youtube.com/edit?o=U&video_id=ObVyh-FxbZk)
 
-_**The Use of Write world**_
-
-Let’s us describe the **Dxl.writeWorld** function 
-
-Format of Function
-
-** DXl.write world**
-**(ID_NUM, Register_Address, Required_value_to_added )**
-
-**ID_NUM**  -  Number of The motor you want to have access 
-
-**Register address** - This will be the address of the Reg where you want to feed the value. For the Different functions, specified registered is defined to have access of.
-
-**Required Value to added** - This will be the Specified value according to the control table, which function is to performed. Predefined value is given to all registered to function accordingly.
-
-
-Let me explained you with One Example
-
- Suppose we have to move motor’s Position to  180 degrees with speed 57RPM.
-
-Moving Speed( Address 32(0x20) ) = 512(0x200)
-
-Goal Position( Address 30(0x1E) ) = 512 (0x200).
-
- We will access data by units of words as shown below. 
-
-Dxl.writeWord(1, 32, 512);  // Configure the speed as 57 RPM 
-
-Dxl.writeWord(1, 30, 512);   // Move to location 180 degrees
-
-Here 1 will be the ID_NUM of the Motor.
-Second space we have 32 and 30. This both are the Registered address of **GOAL VELOCITY** and **GOAL POSITION** function respectively.You can the Registered address of Both the function from the control Table.
-
-
-if( Dxl.getResult() == COMM_RXSUCCESS ){ // Check if the communication was successful..}
-
-![motor_2](https://user-images.githubusercontent.com/29968306/29498998-5b6a7828-85d5-11e7-9930-a17ec46c1e05.PNG)
 
 ## Degree conversion angle to number(0-1023)
 ![xl-320 motor ](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
@@ -125,12 +88,50 @@ After checking the manual, we can find every motor speed unit is about 0.111rpm 
 
 we can use this botton in the IDE Upper right corner to watch it.
 
+_**The Use of Write world**_
+
+Let’s us describe the **Dxl.writeWorld** function 
+
+Format of Function
+
+** DXl.write world**
+**(ID_NUM, Register_Address, Required_value_to_added )**
+
+**ID_NUM**  -  Number of The motor you want to have access 
+
+**Register address** - This will be the address of the Reg where you want to feed the value. For the Different functions, specified registered is defined to have access of.
+
+**Required Value to added** - This will be the Specified value according to the control table, which function is to performed. Predefined value is given to all registered to function accordingly.
+
+
+Let me explained you with One Example
+
+ Suppose we have to move motor’s Position to  180 degrees with speed 57RPM.
+
+Moving Speed( Address 32(0x20) ) = 512(0x200)
+
+Goal Position( Address 30(0x1E) ) = 512 (0x200).
+
+ We will access data by units of words as shown below. 
+
+Dxl.writeWord(1, 32, 512);  // Configure the speed as 57 RPM 
+
+Dxl.writeWord(1, 30, 512);   // Move to location 180 degrees
+
+Here 1 will be the ID_NUM of the Motor.
+Second space we have 32 and 30. This both are the Registered address of **GOAL VELOCITY** and **GOAL POSITION** function respectively.You can the Registered address of Both the function from the control Table.
+
+
+if( Dxl.getResult() == COMM_RXSUCCESS ){ // Check if the communication was successful..}
 
 To move the Dynamixel to the desired location we need to input the desired location to the address that corresponds to the Goal Position. It is composed of 2 bytes (a low-order byte and a high-order byte) as shown below, and instead of accesses them individually we recommend recording 2 bytes (1 word) to the low-order byte 30(0x1E) using writeWord().
 
 ```
 Dxl.writeWord(ID,30,GP) ;
 ```
+
+![motor_2](https://user-images.githubusercontent.com/29968306/29498998-5b6a7828-85d5-11e7-9930-a17ec46c1e05.PNG)
+
 
  | Address | Size(byet) |       Name    |   Description   | Access | Inital Value | Min | Max |
  | ------- | ---------- | ------------- | --------------- | ------ | ------------ | --- | --- |
