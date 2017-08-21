@@ -177,6 +177,7 @@ SJC(5,90,2000);
 ```
 
 **Illustration 2**
+
 This video show the movements of the Robot arms with specific 30 degree. USing left hand rule, Left arm motor will move in Negative 30 while for right arm it will be reverse
 
 [Robotis-mini arm movement](https://www.youtube.com/watch?v=VitRGIagUf4&feature=youtu.be)
