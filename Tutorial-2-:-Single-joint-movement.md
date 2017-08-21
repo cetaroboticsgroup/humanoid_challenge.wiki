@@ -178,8 +178,12 @@ SJC(5,90,2000);
 
 **Illustration 2**
 
-This video show the movements of the Robot arms with specific 30 degree. USing left hand rule, Left arm motor will move in Negative 30 while for right arm it will be reverse
+This video show the movements of the Robot arms with specific 30 degree. Using left-hand rule, Left arm motor will move in Negative 30 while for right arm it will be reverse
 
 [Robotis-mini arm movement](https://www.youtube.com/watch?v=VitRGIagUf4&feature=youtu.be)
+
+
+***
+This 'Tutorials 2' s dealing with SJC (single joint control).SJC function can able to access the joint one at a time in that function for its speed and Goal position. In 'Tutorials 3' we will be using the MJC (Multi joints control) , we will be able to access the multiple joints all  at the same time. This will saves us lots of time and make it more user friendly.
 
 
