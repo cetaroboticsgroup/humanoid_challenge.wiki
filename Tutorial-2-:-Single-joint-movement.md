@@ -1,6 +1,6 @@
 Here we will show some of the examples to get you understand the interface and control structure of the OpenCM with (XL-320 ) Motor.For the beginning, we will show how to Program for one separate joint(Motor). 
 
-![](http://support.robotis.com/en/images/product/darwinmini/darwin_mini_8.jpg)
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/structure.png)
 
 We have two example in this tutorial. The first example (Example 1) use the official API DXL.setPostion. It can adjust the goal position and speed. The second one (Example 2) is created by Baogang Wu. We input time to control. 
 
@@ -83,7 +83,7 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
 {
     int speed;
     int PP = Dxl.readWord(ID,37); // PP:Present Postion
-    speed = ((GP-PP)*1000/T)/0.67; //unit is about 0.111rpm = 0.67deg/s 
+    speed = ((GP-PP)*1000/T)/2.286; //unit is about 0.111rpm = 0.67deg/s=2.286 num 
       if(speed>1023){speed=1023;}
       if(speed<0){speed=-speed;}
     Dxl.writeWord(ID,32,speed) ; // wirte word to motor
@@ -94,7 +94,7 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
 This function is to control single motor. 
 “setpostion”command, we can write speed and goal position to motor.
 This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
-After checking the manual, we can find every motor speed unit is about 0.111rpm = 0.67deg/s. 
+After checking the manual, we can find every motor speed unit is about 0.111rpm = 0.67deg/s= 2.286 per second.
 ```
     SerialUSB.print("Present Speed");
     SerialUSB.println(speed);
