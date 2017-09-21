@@ -99,6 +99,16 @@ Ex:
   MJC(GP7,T);
 ```
 
+## 2.3 Sync Write
+
+In the example, we use SJC to write data to each motor. There's a asynchronous write. That means there will be some delay to each motor. That's terrible. We can use syncWrite Function to fix it.
+
+[Asynchronous Write Error Video](https://youtu.be/-Un-UIr5TAk)
+
+There is the Example. Syncwrite function will be our main control method in the next tutorial.
+
+[Sync Write Example](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/multiJointControl_syncWrite/multiJointControl_syncWrite.ino)
+
 
 
 # 3.R+ Motion
