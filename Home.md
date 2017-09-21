@@ -12,4 +12,6 @@ In this tutorial, We will start with basic Programing for Humanoid Robotics.Here
 
 This section describes the access of the multiple joints by using General specified Function.
 
+[Tutorial 4: Robotic Kinematic](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-4:-Robotic-Kinematic)
+
 [Tutorial 4 :  Plan of Tutorial 4: Humanoid Walking Algorithm ]
