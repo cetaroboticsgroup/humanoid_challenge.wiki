@@ -1,3 +1,3 @@
-# 1. Introduction of Robotic Kinematic
-# 2. Robotis Mini Leg D-H parameter
-# 3. Inverse Kinematic
+# 1. Introduction of Kinematics
+# 2. Robotis Mini Leg Forward Kinematics
+# 3. Robotis Mini Leg Inverse Kinematics
