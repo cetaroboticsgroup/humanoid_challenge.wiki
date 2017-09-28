@@ -14,6 +14,6 @@ This section describes the access of the multiple joints by using General specif
 
 [Tutorial 4: Robotic Kinematic](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-4:-Robotic-Kinematic)
 
-in this tutorial, we will build a D-H 
+In this tutorial, we will do some Robotic kinematic work. We will build the D-H Convention of Robotis Mini, then build the inverse Kinematic matrix.
 
 [Tutorial 4 :  Plan of Tutorial 4: Humanoid Walking Algorithm ]
