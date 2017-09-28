@@ -14,4 +14,6 @@ This section describes the access of the multiple joints by using General specif
 
 [Tutorial 4: Robotic Kinematic](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-4:-Robotic-Kinematic)
 
+in this tutorial, we will build a D-H 
+
 [Tutorial 4 :  Plan of Tutorial 4: Humanoid Walking Algorithm ]
