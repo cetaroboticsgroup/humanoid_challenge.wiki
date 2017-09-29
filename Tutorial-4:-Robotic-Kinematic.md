@@ -45,8 +45,9 @@ Robotis mini leg D-H Parament Table
 |3|4.25|0|0|t3|
 |4|0|-90|1.8|theat13|
 |5|3|0|0|theat15|
+
 T1 =
- 
+
 [ cos(t1), 0,  sin(t1), 0.6*cos(t1)]
 [ sin(t1), 0, -cos(t1), 0.6*sin(t1)]
 [       0, 1,        0,         1.8]
