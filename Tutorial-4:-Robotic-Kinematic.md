@@ -34,7 +34,7 @@ There is a very good video to help you understand D-H Parament
 In DH convention, each homogenous transformation matrix Ai is represented as a product of Four basic transformation 
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/c871f4e80e3c6be1cebb018cfb71de2f12e9e340)
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/bdee2e5ffd67125e28048dca7be40dcc4544b9df)
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6963d0c47a3a894ff0719c8df348d188b996074e)
 
 where R is the 3×3 submatrix describing rotation and T is the 3×1 submatrix describing translation.
 
