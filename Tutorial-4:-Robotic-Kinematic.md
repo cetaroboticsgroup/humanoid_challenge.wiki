@@ -105,7 +105,7 @@ RR =
 
 dR =
  
-                                                                                                 - 4.6*sin(t2) - 4.25*cos(t2)*sin(t3) - 4.25*cos(t3)*sin(t2) - 3*cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))) - 1.8
+[- 4.6*sin(t2) - 4.25*cos(t2)*sin(t3) - 4.25*cos(t3)*sin(t2) - 3*cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))) - 1.8
  0.6*sin(t1) - 1.8*cos(t1) + 4.6*cos(t2)*sin(t1) + 3*cos(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))) - 4.25*sin(t1)*sin(t2)*sin(t3) + 4.25*cos(t2)*cos(t3)*sin(t1)
  0.6*cos(t1) + 1.8*sin(t1) + 4.6*cos(t1)*cos(t2) - 3*sin(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - 4.25*cos(t1)*sin(t2)*sin(t3) + 4.25*cos(t1)*cos(t2)*cos(t3)
 
