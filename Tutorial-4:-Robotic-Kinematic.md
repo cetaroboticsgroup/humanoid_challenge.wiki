@@ -86,6 +86,29 @@ T5 =
 [       0,        0, 1,         0]
 [       0,        0, 0,         1]
 
+We set the ID7 to the base. We need rotate leg Coordinate 90 degrees around the y axis.
+
+Rotate Matrix:
+R_y(b)	=	[cosbeta 0 -sinbeta; 0 1 0; sinbeta 0 cosbeta]
+
+R_y(pi/2)  = [0 0 -1;0 1 0;1 0 0]
+
+### Rotation submatrix 
+
+RR =
+ 
+[                                                    -cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))),                                                   sin(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))),                                 sin(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) - cos(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))]
+[   cos(t1)*sin(t5) - cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))), cos(t1)*cos(t5) + sin(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))), sin(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) - cos(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))]
+[ - sin(t1)*sin(t5) - cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))), sin(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - cos(t5)*sin(t1), sin(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) - cos(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))]
+
+### Position submatrix 
+
+dR =
+ 
+                                                                                                 - 4.6*sin(t2) - 4.25*cos(t2)*sin(t3) - 4.25*cos(t3)*sin(t2) - 3*cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))) - 1.8
+ 0.6*sin(t1) - 1.8*cos(t1) + 4.6*cos(t2)*sin(t1) + 3*cos(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))) - 4.25*sin(t1)*sin(t2)*sin(t3) + 4.25*cos(t2)*cos(t3)*sin(t1)
+ 0.6*cos(t1) + 1.8*sin(t1) + 4.6*cos(t1)*cos(t2) - 3*sin(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - 4.25*cos(t1)*sin(t2)*sin(t3) + 4.25*cos(t1)*cos(t2)*cos(t3)
+
 
 
 ## 2.3 Simulation and Demo
