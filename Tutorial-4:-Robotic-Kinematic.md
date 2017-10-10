@@ -34,7 +34,9 @@ There is a very good video to help you understand D-H Parament
 In DH convention, each homogenous transformation matrix Ai is represented as a product of Four basic transformation 
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/c871f4e80e3c6be1cebb018cfb71de2f12e9e340)
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/bdee2e5ffd67125e28048dca7be40dcc4544b9df)
 
+where R is the 3×3 submatrix describing rotation and T is the 3×1 submatrix describing translation.
 
 Robotis mini leg D-H Parament Table
 
@@ -89,7 +91,8 @@ T5 =
 We set the ID7 to the base. We need rotate leg Coordinate 90 degrees around the y axis.
 
 Rotate Matrix:
-R_y(b)	=	[cosbeta 0 -sinbeta; 0 1 0; sinbeta 0 cosbeta]
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/a6821937d5031de282a190f75312353c970aa2df)
 
 R_y(pi/2)  = [0 0 -1;0 1 0;1 0 0]
 
