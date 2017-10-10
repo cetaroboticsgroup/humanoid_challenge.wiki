@@ -33,10 +33,11 @@ There is a very good video to help you understand D-H Parament
 
 In DH convention, each homogenous transformation matrix Ai is represented as a product of Four basic transformation 
 
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/c871f4e80e3c6be1cebb018cfb71de2f12e9e340)
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/6963d0c47a3a894ff0719c8df348d188b996074e)
 
 where R is the 3×3 submatrix describing rotation and T is the 3×1 submatrix describing translation.
+
+----
 
 Robotis mini leg D-H Parament Table
 
@@ -88,29 +89,35 @@ T5 =
 [       0,        0, 1,         0]
 [       0,        0, 0,         1]
 
+---
+
 We set the ID7 to the base. We need rotate leg Coordinate 90 degrees around the y axis.
 
 Rotate Matrix:
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/a6821937d5031de282a190f75312353c970aa2df)
 
-R_y(pi/2)  = [0 0 -1;0 1 0;1 0 0]
+R_y(pi/2)  = 
+
+[   0 0 -1;
+    0 1 0;
+    1 0 0]
 
 ### Rotation submatrix 
 
-RR =
+R =
  
 [                                                    -cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))),                                                   sin(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))),                                 sin(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) - cos(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))]
 [   cos(t1)*sin(t5) - cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))), cos(t1)*cos(t5) + sin(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))), sin(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) - cos(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))]
 [ - sin(t1)*sin(t5) - cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))), sin(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - cos(t5)*sin(t1), sin(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) - cos(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))]
 
-### Position submatrix 
+### Translation submatrix 
 
-dR =
+T =
  
 [- 4.6*sin(t2) - 4.25*cos(t2)*sin(t3) - 4.25*cos(t3)*sin(t2) - 3*cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))) - 1.8
  0.6*sin(t1) - 1.8*cos(t1) + 4.6*cos(t2)*sin(t1) + 3*cos(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))) - 4.25*sin(t1)*sin(t2)*sin(t3) + 4.25*cos(t2)*cos(t3)*sin(t1)
- 0.6*cos(t1) + 1.8*sin(t1) + 4.6*cos(t1)*cos(t2) - 3*sin(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - 4.25*cos(t1)*sin(t2)*sin(t3) + 4.25*cos(t1)*cos(t2)*cos(t3)
+ 0.6*cos(t1) + 1.8*sin(t1) + 4.6*cos(t1)*cos(t2) - 3*sin(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - 4.25*cos(t1)*sin(t2)*sin(t3) + 4.25*cos(t1)*cos(t2)*cos(t3)]
 
 
 
