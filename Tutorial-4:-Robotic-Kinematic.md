@@ -123,8 +123,12 @@ T =
 
 ## 2.3 Simulation and Demo
 
-[FK Demo](https://www.youtube.com/watch?v=AZryBaJJi-k)
+[Video FK Demo](https://www.youtube.com/watch?v=AZryBaJJi-k)
 
+In this demo, I test the joint theart number[pi/3 pi/3 -pi/3 pi/4 pi/10](60 60 -60 45 18).
+We can find the actual results are the same as the calculated results. It works!
+
+The simulation figure in Matlab is plotted from Robotic toolbox. This toolbox is very useful to do robotic research.
 
 
 # 3. Robotis Mini Leg Inverse Kinematics
