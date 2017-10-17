@@ -8,7 +8,7 @@ The tutorial gives the brief Overview information about the software, Hardware, 
 
 In this tutorial, We will start with basic Programing for Humanoid Robotics.Here we are showing the procedure to access the individual Joint(Motor) for the Robotmini.
 
-[Tutorial 3: Multi-joint-movement ](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial_3-(multi-joint-control-of-Upper-Body)
+[Tutorial 3: Multi-joint-movement ](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-3-(multi-joint-control-of-Upper-Body))
 
 This section describes the access of the multiple joints by using General specified Function.
 
