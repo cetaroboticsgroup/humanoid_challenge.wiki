@@ -123,6 +123,8 @@ T =
 
 ## 2.3 Simulation and Demo
 
+[FK Demo](https://www.youtube.com/watch?v=AZryBaJJi-k)
+
 
 
 # 3. Robotis Mini Leg Inverse Kinematics
