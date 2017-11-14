@@ -139,8 +139,11 @@ The chosen solution is partially geometric and partially algebraic.
 1) Writers give the following symbols represent T
 
 T = [R11 R12 R13 Px;
+
      R21 R22 R23 Py;
+
      R31 R32 R33 Pz;
+
      0   0   0   1 ;]
 
 2. cuculate the t3
