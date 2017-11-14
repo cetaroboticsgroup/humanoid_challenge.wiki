@@ -132,3 +132,17 @@ The simulation figure in Matlab is plotted from Robotic toolbox. This toolbox is
 
 
 # 3. Robotis Mini Leg Inverse Kinematics
+
+Using right leg as the example: givenT , calculate t1,t2,t3,t4,t5
+The chosen solution is partially geometric and partially algebraic. 
+
+1) Writers give the following symbols represent T
+
+T = [R11 R12 R13 Px;
+     R21 R22 R23 Py;
+     R31 R32 R33 Pz;
+     0   0   0   1 ;]
+
+2. cuculate the t3
+ 
+
