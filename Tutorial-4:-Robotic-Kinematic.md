@@ -137,7 +137,7 @@ Inverse kinematics is used to obtain the values of varies joint angles with give
 
 Using leftleg as the example, with the given COM posture ( p0, R ) and ankle 0posture ( p6, R ), each angle of joint can be generated step by step. 
 
-t1,t2,t3,t4,t5are the rotating angles of each joint. The value of A = 0 is the distance from COM to hip in X axis, B = -90 in Z axis, D = -15 in Y axis . L1=42 is length of thigh，L2=45 is length of calf. 
+t1,t2,t3,t4,t5are the rotating angles of each joint. The value of A = 0 is the distance from COM to hip in X axis, B = -90 in Z axis, D = -15 in Y axis . L1=45 is length of thigh，L2=42 is length of calf. 
 
 ### 1. Hip position p1 in world frame.
 
