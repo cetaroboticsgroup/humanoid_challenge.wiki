@@ -103,21 +103,32 @@ R_y(pi/2)  =
     0 1 0;
     1 0 0]
 
-### Rotation submatrix 
+### Solution
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d2b6bdf3074d61dcd61ae2d946bef0aaf151841a)
 
-R =
- 
-[                                                    -cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))),                                                   sin(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))),                                 sin(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) - cos(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))]
-[   cos(t1)*sin(t5) - cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))), cos(t1)*cos(t5) + sin(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))), sin(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) - cos(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))]
-[ - sin(t1)*sin(t5) - cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))), sin(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - cos(t5)*sin(t1), sin(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) - cos(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))]
+RXX = cos(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1))) - sin(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)))
 
-### Translation submatrix 
+RYX = cos(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1))) - sin(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))), 
 
-T =
- 
-[- 4.6*sin(t2) - 4.25*cos(t2)*sin(t3) - 4.25*cos(t3)*sin(t2) - 3*cos(t5)*(cos(t4)*(cos(t2)*sin(t3) + cos(t3)*sin(t2)) + sin(t4)*(cos(t2)*cos(t3) - sin(t2)*sin(t3))) - 1.8
- 0.6*sin(t1) - 1.8*cos(t1) + 4.6*cos(t2)*sin(t1) + 3*cos(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(sin(t1)*sin(t2)*sin(t3) - cos(t2)*cos(t3)*sin(t1)) + sin(t4)*(cos(t2)*sin(t1)*sin(t3) + cos(t3)*sin(t1)*sin(t2))) - 4.25*sin(t1)*sin(t2)*sin(t3) + 4.25*cos(t2)*cos(t3)*sin(t1)
- 0.6*cos(t1) + 1.8*sin(t1) + 4.6*cos(t1)*cos(t2) - 3*sin(t1)*sin(t5) - 3*cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))) - 4.25*cos(t1)*sin(t2)*sin(t3) + 4.25*cos(t1)*cos(t2)*cos(t3)]
+RZX = sin(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) - cos(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2)),                                                                                                                         
+
+RXY = sin(t5)*(cos(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)))) - cos(t1)*cos(t5)*sin(t0)
+
+RYY = sin(t5)*(cos(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)))) + cos(t0)*cos(t1)*cos(t5)
+
+RZY =  cos(t5)*sin(t1) - sin(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2)))
+
+RXZ = cos(t5)*(cos(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)))) + cos(t1)*sin(t0)*sin(t5)
+
+RYZ = cos(t5)*(cos(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)))) - cos(t0)*cos(t1)*sin(t5)
+
+RZZ = - sin(t1)*sin(t5) - cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))),                                                                                      
+
+TX =    - 45*cos(t0)*sin(t2) - 42*cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) - 42*sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - 45*cos(t2)*sin(t0)*sin(t1)]
+
+TY = 45*cos(t0)*cos(t2)*sin(t1) - 42*cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) - 42*sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - 45*sin(t0)*sin(t2) - 15
+
+TZ = 42*cos(t1)*sin(t2)*sin(t3) - 45*cos(t1)*cos(t2) - 42*cos(t1)*cos(t2)*cos(t3) - 90
 
 
 
