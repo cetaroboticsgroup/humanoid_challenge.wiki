@@ -106,29 +106,29 @@ R_y(pi/2)  =
 ### Solution
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d2b6bdf3074d61dcd61ae2d946bef0aaf151841a)
 
-RXX = cos(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1))) - sin(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)))
+RXX = cos(t4) * (cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1))) - sin(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)))
 
-RYX = cos(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1))) - sin(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))), 
+RYX = cos(t4) * (cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1))) - sin(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))), 
 
-RZX = sin(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) - cos(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2)),                                                                                                                         
+RZX = sin(t4) * (cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) - cos(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2)),                                                                                                                         
 
-RXY = sin(t5)*(cos(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)))) - cos(t1)*cos(t5)*sin(t0)
+RXY = sin(t5) * (cos(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)))) - cos(t1)*cos(t5)*sin(t0)
 
-RYY = sin(t5)*(cos(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)))) + cos(t0)*cos(t1)*cos(t5)
+RYY = sin(t5) * (cos(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)))) + cos(t0)*cos(t1)*cos(t5)
 
-RZY =  cos(t5)*sin(t1) - sin(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2)))
+RZY =  cos(t5) * sin(t1) - sin(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2)))
 
-RXZ = cos(t5)*(cos(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)))) + cos(t1)*sin(t0)*sin(t5)
+RXZ = cos(t5) * (cos(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)))) + cos(t1)*sin(t0)*sin(t5)
 
-RYZ = cos(t5)*(cos(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)))) - cos(t0)*cos(t1)*sin(t5)
+RYZ = cos(t5) * (cos(t4)*(cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) + sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2))) + sin(t4)*(cos(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - sin(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)))) - cos(t0)*cos(t1)*sin(t5)
 
-RZZ = - sin(t1)*sin(t5) - cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))),                                                                                      
+RZZ = - sin(t1) * sin(t5) - cos(t5)*(cos(t4)*(cos(t1)*sin(t2)*sin(t3) - cos(t1)*cos(t2)*cos(t3)) + sin(t4)*(cos(t1)*cos(t2)*sin(t3) + cos(t1)*cos(t3)*sin(t2))),                                                                                      
 
-TX =    - 45*cos(t0)*sin(t2) - 42*cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) - 42*sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - 45*cos(t2)*sin(t0)*sin(t1)]
+TX =    - 45 * cos(t0)*sin(t2) - 42*cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) - 42*sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - 45*cos(t2)*sin(t0)*sin(t1)]
 
-TY = 45*cos(t0)*cos(t2)*sin(t1) - 42*cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) - 42*sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - 45*sin(t0)*sin(t2) - 15
+TY = 45 * cos(t0)*cos(t2)*sin(t1) - 42*cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2)*sin(t1)) - 42*sin(t3)*(cos(t2)*sin(t0) + cos(t0)*sin(t1)*sin(t2)) - 45*sin(t0)*sin(t2) - 15
 
-TZ = 42*cos(t1)*sin(t2)*sin(t3) - 45*cos(t1)*cos(t2) - 42*cos(t1)*cos(t2)*cos(t3) - 90
+TZ = 42 * cos(t1)*sin(t2)*sin(t3) - 45*cos(t1)*cos(t2) - 42*cos(t1)*cos(t2)*cos(t3) - 90
 
 
 
@@ -158,7 +158,7 @@ p1 =  p0 + R0*[A,D,B]';
 
 ### 2. Hip position r in ankle frame.
 
-r = R6'*(p1-p6);
+r = R6' * (p1-p6);
 rx = r(1); ry=r(2);rz=r(3);
 
 ### 3. The distance C between ankle and hip can be generated with r 
@@ -167,11 +167,11 @@ C = rx^2+ry^2+rz^2;
 
 ### 4. Law of cosine can be applied to find out the angle of knee (t3)
 
-t3 = -acos((45^2+42^2-C)/(2*45*42))+pi;
+t3 = -acos((45^2+42^2-C)/(2*45 * 42))+pi;
 
 ### 5.Alpha is the angle between L2and r . Using law of sine, Alpha is easy to be find out.
 
-alpha = asin((45*sin(pi-t3))/sqrt(C));
+alpha = asin((45 * sin(pi-t3))/sqrt(C));
 
 ### 6. The roll angle t5 and pitch angle t5 can be generated with vector r .
 
@@ -180,7 +180,7 @@ t4 = -atan2(rx,sign(rx)*sqrt(rx^2+ry^2))-alpha;
 
 ### 7. 2 angles in hip are left to be found. There is the relationship of orientation of each link 
 
- RA = R0*R6*Rx5'*Ry34';
+ RA = R0* R6*Rx5'*Ry34';
 
 R11 = RA(1,1);R12 = RA(1,2);R13 = RA(1,3);
 
@@ -188,6 +188,7 @@ R21 = RA(2,1);R22 = RA(2,2);R23 = RA(2,3);
 
 R31 = RA(3,1);R32 = RA(3,2);R33 = RA(3,3);
 
-t1 = atan2(R32,-R12*sin(t0)+R22*cos(t0));
+t1 = atan2(R32,-R12* sin(t0)+R22*cos(t0));
+
 t0 =atan2(-R12,R22);
 t2 = atan2(-R31,R33);
