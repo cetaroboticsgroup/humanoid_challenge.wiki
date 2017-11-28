@@ -150,6 +150,8 @@ Using leftleg as the example, with the given COM posture ( p0, R ) and ankle 0po
 
 t1,t2,t3,t4,t5are the rotating angles of each joint. The value of A = 0 is the distance from COM to hip in X axis, B = -90 in Z axis, D = -15 in Y axis . L1=45 is length of thigh，L2=42 is length of calf. 
 
+We setting p0 is to [0,0,0],R0 = [1 0 0;0 1 0;0 0 1]. 
+
 ### 1. Hip position p1 in world frame.
 
 p1 =  p0 + R0*[A,D,B]';
@@ -181,7 +183,9 @@ t4 = -atan2(rx,sign(rx)*sqrt(rx^2+ry^2))-alpha;
  RA = R0*R6*Rx5'*Ry34';
 
 R11 = RA(1,1);R12 = RA(1,2);R13 = RA(1,3);
+
 R21 = RA(2,1);R22 = RA(2,2);R23 = RA(2,3);
+
 R31 = RA(3,1);R32 = RA(3,2);R33 = RA(3,3);
 
 t1 = atan2(R32,-R12*sin(t0)+R22*cos(t0));
