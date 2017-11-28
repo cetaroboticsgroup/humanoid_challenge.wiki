@@ -133,19 +133,30 @@ The simulation figure in Matlab is plotted from Robotic toolbox. This toolbox is
 
 # 3. Robotis Mini Leg Inverse Kinematics
 
-Using right leg as the example: givenT , calculate t1,t2,t3,t4,t5
-The chosen solution is partially geometric and partially algebraic. 
+Inverse kinematics is used to obtain the values of varies joint angles with given orientation ( R ) and position ( p ) of the end effector with respect to world frame. For a 5 DOF leg structure Robotis Mini, theoretically there are at most 8 different ways to reach a certain goal.  I will use geometric struture for t3,t4,t5,and and numerical analysis on homogeneous transformation matrix for t1,t2.
 
-1) Writers give the following symbols represent T
+Using leftleg as the example, with the given COM posture ( p0, R ) and ankle 0posture ( p6, R ), each angle of joint can be generated step by step. 
 
-T = [R11 R12 R13 Px;
+t1,t2,t3,t4,t5are the rotating angles of each joint. The value of A = 0 is the distance from COM to hip in X axis, B = -90 in Z axis, D = -15 in Y axis . L1=42 is length of thigh，L2=45 is length of calf. 
 
-     R21 R22 R23 Py;
+1) Hip position p1 in world frame.
+p1 =  p0 + R0*[A,D,B]';
 
-     R31 R32 R33 Pz;
+2) Hip position r in ankle frame.
+r = R6'*(p1-p6);
+rx = r(1); ry=r(2);rz=r(3);
 
-     0   0   0   1 ;]
+3) The distance C between ankle and hip can be generated with r 
+C = rx^2+ry^2+rz^2;
 
-2. cuculate the t3
- 
+4) Law of cosine can be applied to find out the angle of knee (t3)
+t3 = -acos((45^2+42^2-C)/(2*45*42))+pi;
 
+5)Alpha is the angle between L2and r . Using law of sine, Alpha is easy to be find out.
+alpha = asin((45*sin(pi-t3))/sqrt(C));
+
+6) The roll angle t5 and pitch angle t5 can be generated with vector r .
+t5 = atan2(ry,rz);
+t4 = -atan2(rx,sign(rx)*sqrt(rx^2+ry^2))-alpha;
+
+7) 2 angles in hip are left to be found. There is the relationship of orientation of each link 
