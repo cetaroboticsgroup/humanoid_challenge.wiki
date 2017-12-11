@@ -49,6 +49,17 @@ Robotis mini leg D-H Parament Table
 |4|0|-90|0|t4|
 |5|30|0|-18|t5|
 
+In this tutorial,for easy caculate,we suppose leg is on the one line. So d = 0.
+modified  D-H Parament Table
+
+|joint|a|Alpha|d|Theat|
+|:--|:--|:--|:--|:--|
+|1|6|90|0|t1|
+|2|45|0|0|t2|
+|3|42|0|0|t3|
+|4|0|-90|0|t4|
+|5|30|0|0|t5|
+
 T1 =
 
 [ cos(t1), 0,  sin(t1), 0.6*cos(t1)]
@@ -89,22 +100,17 @@ T5 =
 [       0,        0, 1,         0]
 [       0,        0, 0,         1]
 
----
 
-We set the ID7 to the base. We need rotate leg Coordinate 90 degrees around the y axis.
 
-Rotate Matrix:
-
-![](https://wikimedia.org/api/rest_v1/media/math/render/svg/a6821937d5031de282a190f75312353c970aa2df)
-
-R_y(pi/2)  = 
-
-[   0 0 -1;
-    0 1 0;
-    1 0 0]
 
 ### Solution
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d2b6bdf3074d61dcd61ae2d946bef0aaf151841a)
+
+Where the upper left 3 × 3 submatrix of  M represents the relative orientation of the two bodies, and the upper right 3 × 1 represents their relative position or more specifically the body position in frame n-1 represented with element of frame n.
+
+-----
+
+###Solution：
 
 RXX = cos(t4) * (cos(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)) - sin(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1))) - sin(t4)*(cos(t3)*(cos(t0)*sin(t2) + cos(t2)*sin(t0)*sin(t1)) + sin(t3)*(cos(t0)*cos(t2) - sin(t0)*sin(t1)*sin(t2)))
 
@@ -131,7 +137,6 @@ TY = 45 * cos(t0)*cos(t2)*sin(t1) - 42*cos(t3)*(sin(t0)*sin(t2) - cos(t0)*cos(t2
 TZ = 42 * cos(t1)*sin(t2)*sin(t3) - 45*cos(t1)*cos(t2) - 42*cos(t1)*cos(t2)*cos(t3) - 90
 
 
-
 ## 2.3 Simulation and Demo
 
 [Video FK Demo](https://www.youtube.com/watch?v=AZryBaJJi-k)
@@ -145,6 +150,8 @@ The simulation figure in Matlab is plotted from Robotic toolbox. This toolbox is
 # 3. Robotis Mini Leg Inverse Kinematics
 
 Inverse kinematics is used to obtain the values of varies joint angles with given orientation ( R ) and position ( p ) of the end effector with respect to world frame. For a 5 DOF leg structure Robotis Mini, theoretically there are at most 8 different ways to reach a certain goal.  I will use geometric struture for t3,t4,t5,and and numerical analysis on homogeneous transformation matrix for t1,t2.
+
+This cacualation is based on a 6 DOF leg. So we have a assumed t0 (HiP yaw).We assume it as zero. it don't effect the final result.
 
 Using leftleg as the example, with the given COM posture ( p0, R ) and ankle 0posture ( p6, R ), each angle of joint can be generated step by step. 
 
@@ -176,11 +183,11 @@ alpha = asin((45 * sin(pi-t3))/sqrt(C));
 ### 6. The roll angle t5 and pitch angle t5 can be generated with vector r .
 
 t5 = atan2(ry,rz);
-t4 = -atan2(rx,sign(rx)*sqrt(rx^2+ry^2))-alpha;
+t4 = -atan2(rx,sqrt(ry^2+rz^2))-alpha;
 
 ### 7. 2 angles in hip are left to be found. There is the relationship of orientation of each link 
 
- RA = R0* R6*Rx5'*Ry34';
+RA = R0* R6*Rx5'*Ry34';
 
 R11 = RA(1,1);R12 = RA(1,2);R13 = RA(1,3);
 
