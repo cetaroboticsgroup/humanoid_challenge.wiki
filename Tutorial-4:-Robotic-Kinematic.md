@@ -47,7 +47,7 @@ Robotis mini leg D-H Parament Table
 |2|45|0|0|t2|
 |3|42|0|0|t3|
 |4|0|-90|0|t4|
-|5|30|0|-18|t5|
+|5|25|0|-18|t5|
 
 In this tutorial,for easy caculate,we suppose leg is on the one line. So d = 0.
 modified  D-H Parament Table
@@ -58,7 +58,7 @@ modified  D-H Parament Table
 |2|45|0|0|t2|
 |3|42|0|0|t3|
 |4|0|-90|0|t4|
-|5|30|0|0|t5|
+|5|25|0|0|t5|
 
 T1 =
 
@@ -141,7 +141,7 @@ TZ = 42 * cos(t1)*sin(t2)*sin(t3) - 45*cos(t1)*cos(t2) - 42*cos(t1)*cos(t2)*cos(
 
 [Video FK Demo](https://www.youtube.com/watch?v=AZryBaJJi-k)
 
-In this demo, I test the joint theart number[pi/3 pi/3 -pi/3 pi/4 pi/10](60 60 -60 45 18).
+In this demo, I test the joint theart number[pi/3 pi/3 -pi/3 pi/4 pi/10]（60 60 -60 45 18).
 We can find the actual results are the same as the calculated results. It works!
 
 The simulation figure in Matlab is plotted from Robotic toolbox. This toolbox is very useful to do robotic research.
@@ -151,7 +151,7 @@ The simulation figure in Matlab is plotted from Robotic toolbox. This toolbox is
 
 Inverse kinematics is used to obtain the values of varies joint angles with given orientation ( R ) and position ( p ) of the end effector with respect to world frame. For a 5 DOF leg structure Robotis Mini, theoretically there are at most 8 different ways to reach a certain goal.  I will use geometric struture for t3,t4,t5,and and numerical analysis on homogeneous transformation matrix for t1,t2.
 
-This cacualation is based on a 6 DOF leg. So we have a assumed t0 (HiP yaw).We assume it as zero. it don't effect the final result.
+This cacualation is based on a 6 DOF leg. So we have a assumed t0 (HiP yaw).We assume it as zero. It don't effect the final result.
 
 Using leftleg as the example, with the given COM posture ( p0, R ) and ankle 0posture ( p6, R ), each angle of joint can be generated step by step. 
 
@@ -174,13 +174,18 @@ C = rx^2+ry^2+rz^2;
 
 ### 4. Law of cosine can be applied to find out the angle of knee (t3)
 
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/IK-Ankle%26knee.png)
+
 t3 = -acos((45^2+42^2-C)/(2*45 * 42))+pi;
+
 
 ### 5.Alpha is the angle between L2and r . Using law of sine, Alpha is easy to be find out.
 
 alpha = asin((45 * sin(pi-t3))/sqrt(C));
 
 ### 6. The roll angle t5 and pitch angle t5 can be generated with vector r .
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/IK-Front%20view.png)
 
 t5 = atan2(ry,rz);
 t4 = -atan2(rx,sqrt(ry^2+rz^2))-alpha;
@@ -199,3 +204,7 @@ t1 = atan2(R32,-R12* sin(t0)+R22*cos(t0));
 
 t0 =atan2(-R12,R22);
 t2 = atan2(-R31,R33);
+
+## 3.2 IK Demo
+
+[OpenCM - IK Example](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Kinematics/FK/FK.ino)
