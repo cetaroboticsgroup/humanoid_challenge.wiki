@@ -114,7 +114,7 @@ T5 =
 ### Solution
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d2b6bdf3074d61dcd61ae2d946bef0aaf151841a)
 
-M = T1*T2*T3*T4*T5
+M = T1 * T2 * T3 * T4 * T5
 
 Where the upper left 3 × 3 submatrix of  M represents the relative orientation of the two bodies, and the upper right 3 × 1 represents their relative position or more specifically the body position in frame n-1 represented with element of frame n.
 
