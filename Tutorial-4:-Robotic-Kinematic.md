@@ -22,7 +22,7 @@ Before we do kinematics, we should know the limits of each joints.
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Joint-limit-table.png)
 
-### Inverse means the joint move direction is inverse to coordinate rotate. We can add a if statement to fix it.
+Inverse means the joint move direction is inverse to coordinate rotate. We can add a if statement to fix it.
 
 # 2. Robotis Mini Leg Forward Kinematics
 
