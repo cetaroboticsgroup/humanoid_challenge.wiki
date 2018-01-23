@@ -16,6 +16,14 @@ What you can find:	The angles of each joint needed to obtain that position
 
 What we want is IK(Inverse kinematics).  To get Inverse Kinematics, we should do Forward Kinematics analysis first. In this tutorial we analysis robotis mini right leg as example. The motor7 waist is base, the foot is end-effector.
 
+## 1.2 Joint limit Table
+
+Before we do kinematics, we should know the limits of each joints.
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Joint-limit-table.png)
+
+### Inverse means the joint move direction is inverse to coordinate rotate. We can add a if statement to fix it.
+
 # 2. Robotis Mini Leg Forward Kinematics
 
 ## 2.1 Denavit-Hartenberg Representation
