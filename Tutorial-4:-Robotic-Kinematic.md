@@ -47,6 +47,8 @@ where R is the 3×3 submatrix describing rotation and T is the 3×1 submatrix de
 
 ----
 
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Cartesian-frame-leg.png)
+
 Robotis mini leg D-H Parament Table
 
 |joint|a|Alpha|d|Theat|
