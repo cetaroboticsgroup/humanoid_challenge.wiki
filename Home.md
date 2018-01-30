@@ -18,4 +18,4 @@ In this tutorial, we will do some Robotic kinematic work. We will build the D-H 
 
 [Tutorial 5: Static Walking Algorithm](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-5:-Static-Walking-Algorithm)
 
-In this chapter, we will talk about static walking and how to make it work.
+In this chapter, we will talk about what is static walking and how to make it work.
