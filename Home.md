@@ -17,3 +17,5 @@ This section describes the access of the multiple joints by using General specif
 In this tutorial, we will do some Robotic kinematic work. We will build the D-H Convention of Robotis Mini, then build the inverse Kinematic matrix.
 
 [Tutorial 5: Static Walking Algorithm](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-5:-Static-Walking-Algorithm)
+
+In this chapter, we will talk about static walking and how to make it work.
