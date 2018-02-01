@@ -10,11 +10,9 @@ Its parts are 3D printable; you could 3D print different colored feet, hands, or
 
 ![board](https://user-images.githubusercontent.com/29968306/29178986-2676e5e6-7dc1-11e7-81be-2878e66f86a4.PNG)
 
-DARwIn-Mini comes with a rechargeable lithium-ion battery and is compatible with the BIOLOID STEM robotics system.
+Darwin-Mini comes with a rechargeable lithium-ion battery and is compatible with the BIOLOID STEM robotics system.
 
-![robotis_1](https://user-images.githubusercontent.com/29968306/29179109-7b6681a6-7dc1-11e7-9220-11f045a61183.jpg)
-
-Darwin-Mini comes with a rechargeable lithium-ion battery and is compatible with the BIOLOID STEM robotics system. 
+![robotis_1](https://user-images.githubusercontent.com/29968306/29179109-7b6681a6-7dc1-11e7-9220-11f045a61183.jpg) 
 
 Darwin-Mini utilizes the OpenCM9.04-C microcontroller, which runs on a 32bit ARM Cortex-M3, and is easily programmed over USB with Robotis’ OpenCM software.
 
@@ -167,4 +165,3 @@ Nice Software find the motor
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RM-4.png)
 
 Now, we check the states of motors. We can also adjust the values to control the motor. The address value table is in 2.1.1.
-
