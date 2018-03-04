@@ -33,6 +33,11 @@ To get the more information [Click here](http://support.robotis.com/en/product/c
 
 ![](https://user-images.githubusercontent.com/29968306/28810426-b73bae66-7657-11e7-9cfb-4beb99d817e4.PNG)
 
+## **2.1** **Open CM IDE**
+The OpenCM IDE is a cross-platform, open-source IDE designed for programming the open-source embedded controller, the OpenCM9.04. 
+To get the more information [Click here](http://www.robotis.us/opencmide/)
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ide-1.jpg)
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ide-2.jpg)
 
 
 
