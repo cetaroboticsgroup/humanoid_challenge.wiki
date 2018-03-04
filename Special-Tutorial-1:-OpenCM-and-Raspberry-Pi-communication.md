@@ -31,6 +31,8 @@ Please refer to our another page to learn about the Open CM 9.04 in [this page 2
 
 To get the more information [Click here](http://support.robotis.com/en/product/controller/opencm9.04.htm)
 
+![](https://user-images.githubusercontent.com/29968306/28810426-b73bae66-7657-11e7-9cfb-4beb99d817e4.PNG)
+
 
 
 
