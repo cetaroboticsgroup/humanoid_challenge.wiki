@@ -25,7 +25,7 @@ We can find the python in the Raspbian OS as below mentioned image, you have to 
 (https://www.raspberrypi.org/documentation/usage/python/more.md)
 
 
-# **2.** [Open CM 9.04]
+# **2.** Open CM 9.04
 
 Please refer to our another page to learn about the Open CM 9.04 in [this page 2.1.2 section](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-1-:-introduction)
 
@@ -33,11 +33,28 @@ To get the more information [Click here](http://support.robotis.com/en/product/c
 
 ![](https://user-images.githubusercontent.com/29968306/28810426-b73bae66-7657-11e7-9cfb-4beb99d817e4.PNG)
 
+To program and use manually there is a Platform which is based on [Arduino Uno](https://www.arduino.cc/) is called Open CM IDE. We will be using this IDE to upload our Robotis Mini Custom program and to control the Open CM 9.04c. 
 ## **2.1** **Open CM IDE**
 The OpenCM IDE is a cross-platform, open-source IDE designed for programming the open-source embedded controller, the OpenCM9.04. 
 To get the more information [Click here](http://www.robotis.us/opencmide/)
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ide-1.jpg)
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ide-2.jpg)
+
+There is more description on this page for anyone to know more on [OpenCM IDE section 2.2](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-1-:-introduction)
+
+
+# **3.** OpenCM 9.04c and Raspberry pi 
+
+## **3.1** Connection
+
+We will use Micro USB cable to connect to OpenCM 9.04c from Raspberry Pi for communication
+
+
+## **3.2** Checking Serial Permission on Raspberry Pi Linux Environment
+
+We will check in the terminal window if the USB is permitted in the Linux environment or not. we will perform the following steps to give the permission to correct port.
+
+
 
 
 
