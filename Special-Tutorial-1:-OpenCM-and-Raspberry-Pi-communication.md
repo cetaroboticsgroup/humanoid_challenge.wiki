@@ -1,1 +1,37 @@
 # OpenCM and Raspberry Pi communication
+
+# **1.** **Raspberry Pi** 
+The [Raspberry Pi]( https://en.wikipedia.org/wiki/Raspberry_Pi) is a small single-board computers developed in the United Kingdom by the [Raspberry Pi Foundation](https://www.raspberrypi.org/) to promote the teaching of basic computer science in schools and in developing countries. The original model became far more popular than anticipated, selling outside its target market for uses such as robotics. It does not include peripherals (such as keyboards, mice and cases). However, some accessories have been included in several official and unofficial bundles.
+![Raspberry Pi](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/1_1_1_1_1.jpg)
+
+
+## **1.1.** [*Raspbian OS**](https://en.wikipedia.org/wiki/Raspbian)
+[Raspbian](https://www.raspberrypi.org/downloads/raspbian/) is a Debian-based computer operating system for Raspberry Pi. There are several versions of [Raspbian] including Raspbian Stretch and Raspbian Jessie. Since 2015 it has been officially provided by the Raspberry Pi Foundation as the primary operating system for the family of Raspberry Pi single-board computers. Raspbian was created by Mike Thompson and Peter Green as an independent project.The initial build was completed in June 2012. The operating system is still under active development. Raspbian is highly optimized for the Raspberry Pi line's low-performance ARM CPUs.
+![Raspbian OS Environment](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Raspberry-pi-3-raspbian-100656556-orig.png)
+
+### **1.1.1** [Python coding environment](https://www.raspberrypi.org/documentation/usage/python/)
+
+We are going to use python 2.7 environment or [python 2](https://www.python.org/download/releases/2.7.2/) for our first communication tutorial and for the rest of the control scheme to control the Robotis mini's higher level control.
+
+Please refer to this link to learn for Python coding and techniques. [Python Doc](https://docs.python.org/2/tutorial/).
+
+We can find the python in the Raspbian OS as below mentioned image, you have to select the python 2 version for our tutorial as we have used the python 2 version coding.
+
+![Python environment](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/hello_world_terminal.jpg)
+(https://www.raspberrypi.org/documentation/usage/python/)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/app-menu-python3.png)
+
+(https://www.raspberrypi.org/documentation/usage/python/more.md)
+
+
+# **2.** [Open CM 9.04]
+
+Please refer to our another page to learn about the Open CM 9.04 in [this page 2.1.2 section](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-1-:-introduction)
+
+To get the more information [Click here](http://support.robotis.com/en/product/controller/opencm9.04.htm)
+
+
+
+
+
