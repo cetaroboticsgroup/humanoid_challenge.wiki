@@ -49,6 +49,9 @@ There is more description on this page for anyone to know more on [OpenCM IDE se
 
 We will use Micro USB cable to connect to OpenCM 9.04c from Raspberry Pi for communication
 
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RPI%20and%20OpenCM_connection.jpg)
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/RPI%20and%20OpenCM_connection2.jpg)
+
 
 ## **3.2** Checking Serial Permission on Raspberry Pi Linux Environment
 
