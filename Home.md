@@ -19,3 +19,6 @@ In this tutorial, we will do some Robotic kinematic work. We will build the D-H 
 [Tutorial 5: Static Walking Algorithm](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Tutorial-5:-Static-Walking-Algorithm)
 
 In this chapter, we will talk about what is static walking and how to make it work.
+[Special Tutorial 1:-OpenCM-and-Raspberry-Pi-communication](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Special-Tutorial-1:-OpenCM-and-Raspberry-Pi-communication)
+
+In this chapter, we will talk about how can we connect the OpenCM board with Raspberry Pi and communicate through that.
