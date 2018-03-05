@@ -107,6 +107,8 @@ This below code will generate  one Character "a" in the serial monitor when the 
 
 `}`
 
+[Code Link](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/OpenCM%20Serial%20Comm/serial1.ino)
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/OpenCM%20Communication%20Code.png)
 ***
 
