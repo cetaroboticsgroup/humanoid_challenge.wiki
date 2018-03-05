@@ -132,6 +132,8 @@ This below python code will generate "1" in the serial communication and let the
 
 `ser.close()`
 
+[code link](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/RPI%20Serial%20Python/Robotis_test1.py)
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Python%20OpenCM%20communication%20code.png)
 
 After writing python code and running this python program we will see that in the OpenCM IDE serial monitor we are receiving Character "a". 
