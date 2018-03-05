@@ -1,5 +1,5 @@
 # OpenCM and Raspberry Pi communication
-
+  _Author: Mohammad Manzur Murshid, University of Hartford, 2017-2018._
 # **1.** **Raspberry Pi** 
 The [Raspberry Pi]( https://en.wikipedia.org/wiki/Raspberry_Pi) is a small single-board computers developed in the United Kingdom by the [Raspberry Pi Foundation](https://www.raspberrypi.org/) to promote the teaching of basic computer science in schools and in developing countries. The original model became far more popular than anticipated, selling outside its target market for uses such as robotics. It does not include peripherals (such as keyboards, mice and cases). However, some accessories have been included in several official and unofficial bundles.
 ![Raspberry Pi](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/1_1_1_1_1.jpg)
