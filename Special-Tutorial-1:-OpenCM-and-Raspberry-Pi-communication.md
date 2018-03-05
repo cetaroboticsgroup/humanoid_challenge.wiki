@@ -54,8 +54,86 @@ We will use Micro USB cable to connect to OpenCM 9.04c from Raspberry Pi for com
 
 We will check in the terminal window if the USB is permitted in the Linux environment or not. we will perform the following steps to give the permission to correct port.
 
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Finding%20Serial%20port.png)
+
+Then we will find the port and check the what is the permission level
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Serial%20port%20list.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Checking%20serial%20permission.png)
+
+Then will write the following in the terminal window for giving permission to users
+
+### `sudo usermod -a -G dialout <username>`
+
+where "username" is your linux user name. You will need to log out and log in again for this change to take effect.
+
+## **3.3** OpemCM Code for serial communication
+
+This below code will generate  one Character "a" in the serial monitor when the board will receive the command "1" from the serial communication
 
 
+***
+`void setup(){`
 
+`SerialUSB.begin();`
+
+`}`
+
+`byte temp = 0;`  
+
+`void loop(){`
+  
+`if ( SerialUSB.available() ){`
+
+`temp = SerialUSB.read();`
+
+`char a = (char)temp;`
+
+`//int b = a+1;`
+
+`if(a == '1'){`
+
+`SerialUSB.print((char)a);}`
+
+`else if((char)a == 'a'){`
+
+`SerialUSB.print((char)a);}`
+
+`}`
+
+`}`
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/OpenCM%20Communication%20Code.png)
+***
+
+## **3.4** Python code for OpenCM serial communication
+
+This below python code will generate "1" in the serial communication and let the OpenCM board to print the character "a".
+
+`#! /usr/bin/env python`
+
+`import serial`
+
+`connected = True`
+
+`ser = serial.Serial("/dev/ttyACM0", 9600)`
+
+`while not connected:`
+    `serin = ser.read()`
+   ` connected = True`
+
+`ser.write("1")`
+
+`ser.read()`
+
+`ser.close()`
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Python%20OpenCM%20communication%20code.png)
+
+After writing python code and running this python program we will see that in the OpenCM IDE serial monitor we are receiving Character "a". 
+
+
+This way we can write another program to control more high level OpenCM control.
 
 
