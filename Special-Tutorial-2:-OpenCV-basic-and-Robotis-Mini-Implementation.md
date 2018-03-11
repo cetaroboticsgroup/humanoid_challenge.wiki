@@ -17,3 +17,5 @@ It has C++, Python, Java and MATLAB interfaces and supports Windows, Linux, Andr
 Installing OpenCV library for python is little bit tricky than installing any other software. In order to get the full functionality and working OpenCV one must follow the steps for installation provided In this link below.
 [How to install OpenCV 3 on Raspberry Pi Raspbian OS](https://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
 
+** _Please note that you must install Python-2.7 environment in order to follow our tutorial, as we will be using python 2.7 version for our robot control._
+
