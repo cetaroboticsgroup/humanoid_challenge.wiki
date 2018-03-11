@@ -10,5 +10,10 @@ The library has more than 2500 optimized algorithms, which includes a comprehens
 Along with well-established companies like Google, Yahoo, Microsoft, Intel, IBM, Sony, Honda, Toyota that employ the library, there are many startups such as Applied Minds, VideoSurf, and Zeitera, that make extensive use of OpenCV. OpenCV’s deployed uses span the range from stitching streetview images together, detecting intrusions in surveillance video in Israel, monitoring mine equipment in China, helping robots navigate and pick up objects at Willow Garage, detection of swimming pool drowning accidents in Europe, running interactive art in Spain and New York, checking runways for debris in Turkey, inspecting labels on products in factories around the world on to rapid face detection in Japan.
 
 It has C++, Python, Java and MATLAB interfaces and supports Windows, Linux, Android and Mac OS. OpenCV leans mostly towards real-time vision applications and takes advantage of MMX and SSE instructions when available. A full-featured CUDA and OpenCL interfaces are being actively developed right now. There are over 500 algorithms and about 10 times as many functions that compose or support those algorithms. OpenCV is written natively in C++ and has a templated interface that works seamlessly with STL containers.
-![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/1200px-OpenCV_Logo_with_text_svg_version.svg.png)
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/1200px-OpenCV_Logo_with_text_svg_version.svg.png)\
+
+## **1.1** **How to install OpenCV 3 on Raspberry Pi Raspbian OS** 
+
+Installing OpenCV library for python is little bit tricky than installing any other software. In order to get get the full functionality and working OpenCV one must follow the steps for installation provided In this link below.
+[How to install OpenCV 3 on Raspberry Pi Raspbian OS](https://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
 
