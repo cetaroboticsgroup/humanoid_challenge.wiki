@@ -23,3 +23,5 @@ In this chapter, we will talk about what is static walking and how to make it wo
 [Special Tutorial 1:-OpenCM-and-Raspberry-Pi-communication](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Special-Tutorial-1:-OpenCM-and-Raspberry-Pi-communication)
 
 In this chapter, we will talk about how can we connect the OpenCM board with Raspberry Pi and communicate through that.
+
+[Special-Tutorial-2:-OpenCV-basic-and-Robotis-Mini-Implementation](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Special-Tutorial-2:-OpenCV-basic-and-Robotis-Mini-Implementation)
