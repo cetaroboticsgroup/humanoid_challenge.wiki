@@ -1,5 +1,5 @@
 # OpenCV basic and Robotis Mini Implementation
-   _Author: [Mohammad Manzur Murshid](https://github.com/shazib2t), University of Hartford, 2017-2018._\
+   _Author: [Mohammad Manzur Murshid](https://github.com/shazib2t), University of Hartford, 2017-2018._
 
 # **1.** **OpenCV**
 
@@ -18,4 +18,39 @@ Installing OpenCV library for python is little bit tricky than installing any ot
 [How to install OpenCV 3 on Raspberry Pi Raspbian OS](https://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/)
 
 ** _Please note that you must install Python-2.7 environment in order to follow our tutorial, as we will be using python 2.7 version for our robot control._
+
+## **1.2** **Configuaring OpenCV environment and working on OpenCV**
+
+After installing the OpenCV we have to configure the environment to be able to program and use the functionality. To do this we will do this following steps:
+
+1. We have to open terminal in linux OS, use Control+T command from keyboard for shortcut
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/terminal.png)
+
+2. We have to type this following command 
+
+`sudo gedit .bashrc`
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/terminal_bash.png)
+ 
+After entering your logging password the bashrc file will open, where we have to insert this lines
+
+3. In order to work in OpenCV we have to work in virtual environments. we have to show the path for this in the bash file, other wise we have to call the ~source everytime we want to use the OpenCV library and again type this command to activate the virtual environment.We have to add this lines in the bashrc file. 
+
+`# virtualenv and virtualenvwrapper`
+
+`export WORKON_HOME=/home/manzur/.virtualenvs`
+
+`source /usr/local/bin/virtualenvwrapper.sh`
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/bashrc.png)
+
+Then we can work on the virtual environment we setup earlier during the OpenCV Installation.
+
+4. Now we have open the terminal again  and we will type the "workon cv" and press enter.Then we will see as per below picture that we are in the OpenCV environment.
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/OpenCV_environment.png) 
+
+
+
 
