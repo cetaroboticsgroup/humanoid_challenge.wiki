@@ -57,6 +57,8 @@ Then we can work on the virtual environment we setup earlier during the OpenCV I
 
 We can use the below code for detecting a red color ball
 
+[code](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/ball_tracking/ball_tracking.py)
+
 `while True:
 	# grab the current frame
 	(grabbed, frame) = camera.read()
