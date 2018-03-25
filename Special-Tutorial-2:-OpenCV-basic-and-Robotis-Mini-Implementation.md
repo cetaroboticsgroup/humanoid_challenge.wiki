@@ -81,3 +81,8 @@ We can use the below code for detecting a red color ball
 	cnts = cv2.findContours(mask.copy(), cv2.RETR_EXTERNAL,
 		cv2.CHAIN_APPROX_SIMPLE)[-2]
 	center = None`
+
+
+# **3.** **Ball detection and Robotis Movement**
+
+After writing the program in the python you have to write the program in the OpenCM for controlling the Robotis Mini. Below is the code we wrote for the Robotis mini which is able to move its hand when it sees the Red Ball.
