@@ -2,3 +2,48 @@
  _Author: [Mohammad Manzur Murshid](https://github.com/shazib2t), University of Hartford, 2017-2018._
 
 # **1.** **Real VNC**
+
+VNC Connect is screen sharing software that enables you to solve problems, help people and work remotely. Benefits.Control remote computers as though sitting in front of them, at any time, from any device. Features.
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/12.png)
+
+## **1.1** **Real VNC Installation**
+
+Go the [link](https://www.realvnc.com/en/connect/download/vnc/) mentioned website and download according to your Operating system. We are using the Linux Ubuntu 16.04 debian version x64
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/1.png)
+
+
+### 1.1.1 **Installing VNC**
+The click on the downloaded file and then click on the install button on the applicatin window. After installation we are done for now in the linux machine.
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/2.png)
+
+
+***
+
+## **2.** **Raspberry Pi configuration and Installation**
+
+### **2.1** **Configure and Installation**
+
+Open up a terminal window
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/3.png)
+
+Then we have to type in `sudo apt-get update`
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/4.png)
+
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/5.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/6.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/7.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/8.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/9.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/10.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/11.png)
+
