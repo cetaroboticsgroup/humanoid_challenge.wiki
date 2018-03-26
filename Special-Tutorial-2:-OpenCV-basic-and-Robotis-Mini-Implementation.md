@@ -139,6 +139,8 @@ The below picture is showing the robot is able to detect the red ball and make s
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ball_detect.png)
 
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ball_detection_3.png)
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ball_detection_2.png)
 
 This way we can write more advanced program and AI to control the Robotis mini and make it do the task we need.
