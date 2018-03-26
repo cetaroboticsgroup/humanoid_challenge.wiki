@@ -85,4 +85,60 @@ We can use the below code for detecting a red color ball
 
 # **3.** **Ball detection and Robotis Movement**
 
+## **3.1** **Ball detection code**
+
 After writing the program in the python you have to write the program in the OpenCM for controlling the Robotis Mini. Below is the code we wrote for the Robotis mini which is able to move its hand when it sees the Red Ball.
+
+click on this link [code](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/ball_tracking/Ceta_bal_tracking.ino) to find the code for this file program
+
+`/* Serial device defines for dxl bus */`
+`#define DXL_BUS_SERIAL1 1  //Dynamixel on Serial1(USART1)  <-OpenCM9.04`
+`#define DXL_BUS_SERIAL2 2  //Dynamixel on Serial2(USART2)  <-LN101,BT210`
+`#define DXL_BUS_SERIAL3 3  //Dynamixel on Serial3(USART3)  <-OpenCM 485EXP`
+`/* Dynamixel ID defines */`
+`#define ID_NUM 1`
+`/* Control table defines */`
+`#define GOAL_POSITION 30`
+
+`Dynamixel Dxl(DXL_BUS_SERIAL1);`
+
+`void setup(){`
+`SerialUSB.begin();`
+
+ `// Dynamixel 2.0 Baudrate -> 0: 9600, 1: 57600, 2: 115200, 3: 1Mbps `
+  `Dxl.begin(3);`
+  `Dxl.jointMode(ID_NUM); //jointMode() is to use position mode`
+`}`
+
+`byte temp = 0;  `
+
+`void loop(){`
+  
+`if ( SerialUSB.available() ){`
+`temp = SerialUSB.read();`
+`char a = (char)temp;`
+`//int b = a+1;`
+`if(a == '1'){`
+ `Dxl.writeWord(ID_NUM, GOAL_POSITION, 512); `
+`SerialUSB.print((char)a);}`
+`else if((char)a == '0'){`
+`SerialUSB.print((char)a);`
+`Dxl.writeWord(ID_NUM, GOAL_POSITION, 300);`
+`}`
+`else{`
+`Dxl.writeWord(ID_NUM, GOAL_POSITION, 0);`
+`delay(1000);}`
+
+`}`
+
+`}`
+
+## **3.2** **Ball detection sample image**
+
+The below picture is showing the robot is able to detect the red ball and make some movements
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ball_detect.png)
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/ball_detection_2.png)
+
+This way we can write more advanced program and AI to control the Robotis mini and make it do the task we need.
