@@ -57,7 +57,7 @@ Then we can work on the virtual environment we setup earlier during the OpenCV I
 
 We can use the below code for detecting a red color ball
 
-[code](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/ball_tracking/ball_tracking.py)
+You can click on the [**code**](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/ball_tracking/ball_tracking.py) link to go the code section directly
 
 `while True:
 	# grab the current frame
@@ -89,7 +89,7 @@ We can use the below code for detecting a red color ball
 
 After writing the program in the python you have to write the program in the OpenCM for controlling the Robotis Mini. Below is the code we wrote for the Robotis mini which is able to move its hand when it sees the Red Ball.
 
-click on this link [code](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/ball_tracking/Ceta_bal_tracking.ino) to find the code for this file program
+Click on this link [**code**](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/ball_tracking/Ceta_bal_tracking.ino) to find the code for this file program
 
 `/* Serial device defines for dxl bus */`
 `#define DXL_BUS_SERIAL1 1  //Dynamixel on Serial1(USART1)  <-OpenCM9.04`
