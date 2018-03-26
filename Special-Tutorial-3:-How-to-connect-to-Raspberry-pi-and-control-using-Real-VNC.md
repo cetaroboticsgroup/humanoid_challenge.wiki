@@ -43,6 +43,27 @@ Then we have to type in `sudo apt-get update`
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/9.png)
 
+We have to enter this lines in order for the VNC to start after booting up the Raspberry Pi.
+
+`[Desktop Entry]`
+
+`Encoding=UTF-8`
+
+`Type=Application`
+
+`Name=Vino`
+
+`Comment=`
+
+`Exec=/usr/lib/vino/vino-server`
+
+`StartupNotify=false`
+
+`Terminal=false`
+
+`Hidden=false`
+
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/10.png)
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/11.png)
