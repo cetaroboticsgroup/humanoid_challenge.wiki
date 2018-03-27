@@ -31,3 +31,5 @@ In this chapter, we will talk about how can we connect the OpenCM board with Ras
 In this chapter, we will learn about the famous OpenCV Library for computer vision and robotics, and also we will learn how to use in our Robotis Mini platform.
 
 [Special Tutorial 3: How to connect to Raspberry pi and control using Real VNC](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Special-Tutorial-3:-How-to-connect-to-Raspberry-pi-and-control-using-Real-VNC) 
+
+In this chapter, we will learn about How to connect to Raspberry pi and control using Real VNC from a ground computer.
