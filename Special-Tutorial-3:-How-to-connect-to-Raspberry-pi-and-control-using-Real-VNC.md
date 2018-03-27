@@ -32,14 +32,21 @@ Open up a terminal window
 Then we have to type in `sudo apt-get update`
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/4.png)
 
+Then we have to install using the following command `sudo apt-get install vino dconf-editor`
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/5.png)
 
+Then we will open the dconfig and shown in the image below 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/6.png)
 
+We will go the window as in the image and check or un-check just as showed in the image below for default operation
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/7.png)
 
+We will then search for the autostart folder, if its not there then we have to create a new auto start folder as mentioned below: `mkdir /home/pi/.config/autostart/`
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/8.png)
+
+Then we will going to edit that desktop file for auto starting of the configuration everytime we open the raspberry pi: `nano /home/pi/.config/autostart/vino.desktop`
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/9.png)
 
