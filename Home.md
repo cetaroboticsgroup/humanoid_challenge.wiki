@@ -32,4 +32,4 @@ In this chapter, we will learn about the famous OpenCV Library for computer visi
 
 [Special Tutorial 3: How to connect to Raspberry pi and control using Real VNC](https://github.com/cetaroboticsgroup/humanoid_challenge/wiki/Special-Tutorial-3:-How-to-connect-to-Raspberry-pi-and-control-using-Real-VNC) 
 
-In this chapter, we will learn about How to connect to Raspberry pi and control using Real VNC from a ground computer.
+In this final chapter, we will learn about How to connect to Raspberry pi and control using Real VNC from a ground computer.
