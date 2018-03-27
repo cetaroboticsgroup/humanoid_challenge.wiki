@@ -41,8 +41,8 @@ This example shows how to set the position of a Dynamixel (XL-320) with ID 1. Th
 
 In the first example, we use delay(1000) to give motor enough time to run command and use number(0-1023) to control the motor angle.
 
-Using number isn't intuitive. We need to calculate delay time for every motion 
-Therefore I create two function d(degree conversion) and SJC(Single Joint Control) to replace them.
+Using number isn't intuitive. We need to calculate a delay time for every motion 
+Therefore I create two function d(degree conversion) and SJC(Single-JointControl) to replace them.
 
 
 [Example 2](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/singleJointControl/singleJointControl.ino)
@@ -54,7 +54,7 @@ Therefore I create two function d(degree conversion) and SJC(Single Joint Contro
 ![xl-320 motor ](http://support.robotis.com/en/images/product/actuator/dynamixel/dx_series/dx_series_goal.png)
 
 We can see the motor move range is 0-300, the middle position is 150 degree. 
-This isn't good for us to design the motion for robot. Therefore, let's do some deformation.
+This isn't good for us to design the motion for the robot. Therefore, let's do some deformation.
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/engine-Postion.png)
 
@@ -75,7 +75,7 @@ int d (float input){
 }
 ```
 
-This function input is degree, output is control number for motor.
+This function input is the degree, the output is the control number for the motor.
 
 ## Single Joint Control function
 ```
@@ -92,8 +92,8 @@ void SJC(int ID,int GP,int T)//ID num, Goal postion, Time(ms)
 ```
 
 This function is to control single motor. 
-“setpostion”command, we can write speed and goal position to motor.
-This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need add a delay commond after every motion.
+“setpostion” command, we can write speed and goal position to the motor.
+This function can calculate the speed depend on the distance (goal position to present position) and the time to calculate a suitable speed. The function also can delay the suitable time, so we don't need to add a delay command after every motion.
 After checking the manual, we can find every motor speed unit is about 0.111rpm = 0.67deg/s= 2.286 per second.
 ```
     SerialUSB.print("Present Speed");
@@ -120,7 +120,7 @@ Format of Function
 
 **ID_NUM**  -  Number of The motor you want to have access 
 
-**Register address** - This will be the address of the Reg where you want to feed the value. For the Different functions, specified registered is defined to have access of.
+**Register address** - This will be the address of the Reg where you want to feed the value. For the Different functions, specified registered is defined to have access to.
 
 **Required Value to added** - This will be the Specified value according to the control table, which function is to performed. Predefined value is given to all registered to function accordingly.
 
@@ -178,12 +178,12 @@ SJC(5,90,2000);
 
 **Illustration 2**
 
-This video show the movements of the Robot arms with specific 30 degree. Using left-hand rule, Left arm motor will move in Negative 30 while for right arm it will be reverse
+This video shows the movements of the Robot arms with specific 30 degree. Using left-hand rule, Left arm motor will move in Negative 30 while for right arm it will be reverse
 
 [Robotis-mini arm movement](https://www.youtube.com/watch?v=VitRGIagUf4&feature=youtu.be)
 
 
 ***
-This 'Tutorials 2' s dealing with SJC (single joint control).SJC function can able to access the joint one at a time in that function for its speed and Goal position. In 'Tutorials 3' we will be using the MJC (Multi joints control) , we will be able to access the multiple joints all  at the same time. This will saves us lots of time and make it more user friendly.
+This 'Tutorials 2' s dealing with SJC (single joint control).SJC function can able to access the joint one at a time in that function for its speed and Goal position. In 'Tutorials 3' we will be using the MJC (Multi joints control), we will be able to access the multiple joints all at the same time. This will saves us lots of time and make it more user-friendly.
 
 
