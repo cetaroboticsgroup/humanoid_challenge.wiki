@@ -3,7 +3,7 @@
 
 # **1.** **Real VNC**
 
-VNC Connect is screen sharing software that enables you to solve problems, help people and work remotely. Benefits.Control remote computers as though sitting in front of them, at any time, from any device. Features.
+[VNC](https://www.realvnc.com/en/) Connect is screen sharing software that enables you to solve problems, help people and work remotely. Benefits.Control remote computers as though sitting in front of them, at any time, from any device. Features.
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/12.png)
 
