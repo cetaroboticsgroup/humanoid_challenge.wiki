@@ -82,6 +82,9 @@ After completing this and saving the file we have to restart the Raspberry pi.
 
 After the restart of Pi we can now start the VNC from the linux machine and enter the IP and mentioned below image. Then we just have to connect. 
 
+
+![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/Remote_desktop_opening.png)
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/11.png)
 
 Thats it, we are done. Now we can use the Raspberry Pi from the ground PC 
