@@ -66,5 +66,15 @@ We have to enter this lines in order for the VNC to start after booting up the R
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/10.png)
 
+After completing this and saving the file we have to restart the Raspberry pi.
+
+
+## **3.** **Running the VNC in linux machine**
+
+### **3.1** **VNC in Ground Machine**
+
+After the restart of Pi we can now start the VNC from the linux machine and enter the IP and mentioned below image. Then we just have to connect. 
+
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/VNC/11.png)
 
+Thats it, we are done. Now we can use the Raspberry Pi from the ground PC 
