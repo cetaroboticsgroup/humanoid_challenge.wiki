@@ -13,7 +13,7 @@ As you can see the figure above
 Left_Hand_rule
 
 
-![left_hand](https://user-images.githubusercontent.com/29968306/29499279-bec9b5ea-85db-11e7-903a-ae97dd3ed6dc.jpg)
+![left_hand](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/Left-Hand-Rule.jpg)
 
 You can see the rotation rule Left-hand rule
 Three coordinate is shown indicating the figure with respective coordinates.
