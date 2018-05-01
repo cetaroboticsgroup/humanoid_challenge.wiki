@@ -1,3 +1,7 @@
+Author:[Baogang Wu](https://github.com/Monsoon117), University of Hartford, 2017-2018.
+
+---
+
 # 1.The structure of Robotis
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/structure.png)
 
