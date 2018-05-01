@@ -1,5 +1,7 @@
 Author:[Baogang Wu](https://github.com/Monsoon117), University of Hartford, 2017-2018.
+
 ---
+
 Here we will show some of the examples to get you understand the interface and control structure of the OpenCM with (XL-320 ) Motor.For the beginning, we will show how to Program for one separate joint(Motor). 
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/structure.png)
