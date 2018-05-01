@@ -1,3 +1,5 @@
+Author:[Baogang Wu](https://github.com/Monsoon117), University of Hartford, 2017-2018.
+---
 Here we will show some of the examples to get you understand the interface and control structure of the OpenCM with (XL-320 ) Motor.For the beginning, we will show how to Program for one separate joint(Motor). 
 
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/structure.png)
@@ -59,7 +61,7 @@ This isn't good for us to design the motion for the robot. Therefore, let's do s
 ![](https://github.com/cetaroboticsgroup/humanoid_challenge/blob/master/Picture/engine-Postion.png)
 
 Adjusting the middle to 0 degree. CCW is positive and CW is negative.So 150 degree is 1023,-150 is 0 and 0 degree is 512.
-Using the number(0-1023) to control the motor isn't intuitive. For convenience， we need an angle conversion.
+Using the number(0-1023) to control the motor isn't intuitive. For the convenience of design， we need an angle conversion.
 
 ```
 //Angle conversion (degree to 0-1023)
