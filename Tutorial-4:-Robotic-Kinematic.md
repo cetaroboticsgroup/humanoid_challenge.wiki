@@ -1,3 +1,7 @@
+Author:[Baogang Wu](https://github.com/Monsoon117), University of Hartford, 2017-2018.
+
+---
+
 # 1. Introduction of Kinematics
 ## 1.1 two kinematics topics
 * **Forward Kinematics (angles to position)**
